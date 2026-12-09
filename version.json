@@ -1,12 +1,21 @@
 {
- "v": "20261209a",
+ "v": "20261209c",
  "notes": {
-  "nl": "• Op de Mac (muis): tekst selecteren in het splitscreen werkt nu weer",
-  "en": "• On Mac (mouse): selecting text in the split screen works again",
-  "es": "• En Mac (ratón): ya se puede seleccionar texto en la pantalla dividida",
-  "de": "• Am Mac (Maus): Text im Splitscreen lässt sich wieder markieren"
+  "nl": "Thema's: teksten en citaten als gewone tekst, mooiere layout",
+  "en": "Topics: verses and quotes as plain text, nicer layout",
+  "es": "Temas: versículos y citas como texto, mejor diseño",
+  "de": "Themen: Verse und Zitate als einfacher Text, schöneres Layout"
  },
  "log": [
+  {
+   "v": "20261209c",
+   "notes": {
+    "nl": "Thema's: teksten en citaten als gewone tekst, mooiere layout",
+    "en": "Topics: verses and quotes as plain text, nicer layout",
+    "es": "Temas: versículos y citas como texto, mejor diseño",
+    "de": "Themen: Verse und Zitate als einfacher Text, schöneres Layout"
+   }
+  },
   {
    "v": "20261209a",
    "nl": "• Op de Mac (muis): tekst selecteren in het splitscreen werkt nu weer",
