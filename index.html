@@ -462,7 +462,7 @@ body.study-open #toast{z-index:19800}
 /* ── VERSE ACCORDION ── */
 .vac{display:none;padding:0;background:#d6f0ee;border:1.5px solid #a8d8d4;border-radius:16px;margin:6px 14px 10px;overflow:hidden;box-shadow:0 2px 8px rgba(26,122,138,.10)}
 .vac.open{display:block}
-.vac-tabs{display:flex;border-bottom:1.5px solid #a8d8d4;background:#c4ebe8;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 8px}
+.vac-tabs{position:sticky;top:0;z-index:6;flex-shrink:0;display:flex;border-bottom:1.5px solid #a8d8d4;background:#c4ebe8;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 8px}
 .vac-tab{flex-shrink:0;padding:8px 10px;font-size:11px;font-weight:700;color:var(--ink3);
  cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;transition:all .15s;letter-spacing:.2px}
 .vac-tab.on{color:var(--c1);border-bottom-color:var(--c2);font-weight:800}
@@ -22244,7 +22244,7 @@ function mdToHtml(md){
  function inline(s){
  s=esc(s);
  s=s.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
- s=s.replace(/(^|\s)\*([^*\s][^*]*?)\*(?=\s|$)/g,'$1<em>$2</em>');
+ s=s.replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s).,;:!?]|$)/g,'$1<em>$2</em>');
  return s;
  }
  var blocks=(md||'').split(/\n\s*\n/);
@@ -22268,7 +22268,15 @@ function mdToHtml(md){
  return;
  }
  }
- html+='<p>'+inline(lines.join(' '))+'</p>';
+ var buf=[];
+ function fl(){if(buf.length){html+='<p>'+inline(buf.join(' '))+'</p>';buf=[];}}
+ lines.forEach(function(l){
+ var h2=l.match(/^(#{1,4})\s+(.*)$/);
+ if(h2){fl();var lv=Math.min(h2[1].length+2,5);html+='<h'+lv+' style="font-size:15px;margin:14px 0 4px;color:var(--ink1);font-weight:700">'+inline(h2[2])+'</h'+lv+'>';}
+ else if(/^---+$/.test(l)){fl();html+='<hr style="border:none;border-top:1px solid var(--paper3);margin:10px 0">';}
+ else buf.push(l);
+ });
+ fl();
  });
  return html;
 }
