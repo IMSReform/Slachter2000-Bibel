@@ -33695,6 +33695,7 @@ function rTopic(body,title){
  if(!items.length)list.appendChild(el('div','tp-empty',t('emptyItems')));
  items.forEach(function(it,idx){
   var c=el('div','tp-item'+(it.type==='quote'?' tp-quote':''));
+  c.dataset.tl=it.type==='quote'?'EGW':({nl:'Bijbel',es:'Biblia',en:'Bible',de:'Bibel'}[LANG]||'Bible');
   var h=el('div','tp-ih');
   h.appendChild(el('span','tp-ref2',refOf(it)));
   if(it.type==='quote')h.appendChild(el('span','tp-tag',t('quote')+(it.src?' · '+it.src:'')));
@@ -36340,7 +36341,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261209c';
+var BUILD='20261210y';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
@@ -36354,7 +36355,7 @@ try{if(ss('upd2')==='1'){ss('upd2','0');setTimeout(function(){location.reload();
 function show(j){
  if(document.getElementById('updbanner'))return;
  var notes=(j.notes&&(j.notes[lang()]||j.notes.en))||'';
- if(j.log&&j.log.length){var L=lang(),ls=[];j.log.forEach(function(e){if(String(e.v)>BUILD){var t=e[L]||e.en||'';if(t)ls.push(t);}});if(ls.length)notes=ls.join('\n');}
+ try{var L=lang(),ls=[],seen={};(j.log||[]).concat([{v:j.v,notes:j.notes}]).sort(function(a,b){return String(b.v)<String(a.v)?-1:1;}).forEach(function(e){if(String(e.v)>BUILD&&!seen[e.v]){seen[e.v]=1;var nn=e.notes||e;var t=nn[L]||nn.en||'';if(t)ls.push('\u2022 '+t);}});if(ls.length)notes=ls.join('\n');}catch(er){}
  var d=document.createElement('div');d.id='updbanner';
  d.style.cssText='position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:2147483200;background:#0c3d52;color:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 8px 28px rgba(0,0,0,.28);font:14px/1.4 Roboto,system-ui,sans-serif;max-width:520px;margin:0 auto';
  var h=document.createElement('div');h.style.cssText='display:flex;align-items:center;gap:8px';
@@ -36402,6 +36403,17 @@ window.checkForUpdate=check;
 #topicsPanel .tp-acts{opacity:.4;transition:opacity .15s}
 #topicsPanel .tp-item:hover .tp-acts,#topicsPanel .tp-item:focus-within .tp-acts{opacity:1}
 #topicsPanel .tp2-grip{opacity:.6;font-size:17px}
+#topicsPanel .tp-list{padding-top:28px}
+#topicsPanel .tp-item{position:relative;margin:0!important;padding:14px 16px 28px!important;border:0 solid #bcd3f2!important;border-width:0 1.5px 1.5px!important;border-radius:0!important;background:#e6f0fc!important;box-shadow:none!important}
+#topicsPanel .tp-item:first-child{border-top-width:1.5px!important;border-radius:12px 12px 0 0!important}
+#topicsPanel .tp-item:last-child{border-radius:0 0 12px 12px!important;padding-bottom:14px!important}
+#topicsPanel .tp-item:only-child{border-radius:12px!important}
+#topicsPanel .tp-item.tp-quote{background:#fff!important;border-color:#dde3e1!important;border-left-width:1.5px!important;margin-left:0!important;padding-left:16px!important}
+#topicsPanel .tp-item:before{content:attr(data-tl);position:absolute;right:14px;bottom:calc(100% - .5px);height:20px;line-height:20px;padding:0 12px;border-radius:10px 10px 0 0;background:#62c1b9;color:#fff;font-size:10px;font-weight:800;letter-spacing:.3px;z-index:2;box-shadow:0 -1px 3px rgba(0,0,0,.10)}
+#topicsPanel .tp-itxt{font-family:Roboto,system-ui,sans-serif!important;font-size:15.5px!important;line-height:1.8!important}
+#topicsPanel .tp-quote .tp-itxt{font-style:normal!important}
+body.dark #topicsPanel .tp-item{background:#1c3340!important;border-color:#2c4a58!important}
+body.dark #topicsPanel .tp-item.tp-quote{background:#16262d!important;border-color:#2c4a52!important}
 </style>
 </body>
 </html>

@@ -1,12 +1,57 @@
 {
- "v": "20261209c",
+ "v": "20261210y",
  "notes": {
-  "nl": "Thema's: teksten en citaten als gewone tekst, mooiere layout",
-  "en": "Topics: verses and quotes as plain text, nicer layout",
-  "es": "Temas: versículos y citas como texto, mejor diseño",
-  "de": "Themen: Verse und Zitate als einfacher Text, schöneres Layout"
+  "nl": "Update-melding toont nu alle wijzigingen sinds jouw laatste update.",
+  "en": "The update notice now lists all changes since your last update.",
+  "es": "El aviso de actualización muestra ahora todos los cambios desde tu última actualización.",
+  "de": "Die Update-Meldung zeigt jetzt alle Änderungen seit deinem letzten Update."
  },
  "log": [
+  {
+   "v": "20261210x01",
+   "notes": {
+    "nl": "Woorden linken is korter: selecteer, Link, selecteer, Link — de draad wordt automatisch gemaakt.",
+    "en": "Linking words is shorter: select, Link, select, Link — the thread is created automatically.",
+    "es": "Vincular palabras es más corto: selecciona, Vincular, selecciona, Vincular — el hilo se crea solo.",
+    "de": "Wörter verknüpfen ist kürzer: markieren, Link, markieren, Link — der Faden entsteht automatisch."
+   }
+  },
+  {
+   "v": "20261210x02",
+   "notes": {
+    "nl": "Nieuw icoon voor tekst toevoegen aan een studie of S.S. Les.",
+    "en": "New icon for adding text to a study or SS lesson.",
+    "es": "Nuevo icono para añadir texto a un estudio o lección.",
+    "de": "Neues Symbol zum Hinzufügen von Text zu Studie oder Lektion."
+   }
+  },
+  {
+   "v": "20261210x03",
+   "notes": {
+    "nl": "Vers-popup: de tabbalk (Verwijzingen / EGW / SDABC / AI) blijft altijd zichtbaar; AI-commentaar netter opgemaakt.",
+    "en": "Verse popup: the tab bar (Refs / EGW / SDABC / AI) always stays visible; AI commentary formatted better.",
+    "es": "Ventana del versículo: la barra de pestañas (Refs / EGW / SDABC / IA) siempre visible; comentario IA mejor formateado.",
+    "de": "Vers-Popup: Die Tab-Leiste (Verweise / EGW / SDABC / KI) bleibt sichtbar; KI-Kommentar besser formatiert."
+   }
+  },
+  {
+   "v": "20261210x04",
+   "notes": {
+    "nl": "Onderwerpen: kaarten in dezelfde stijl als de S.S. Lessen, met Bijbel / EGW tab.",
+    "en": "Topics: cards in the same style as the SS Lessons, with Bible / EGW tab.",
+    "es": "Temas: tarjetas con el mismo estilo que las lecciones, con pestaña Biblia / EGW.",
+    "de": "Themen: Karten im Stil der Lektionen, mit Bibel- / EGW-Reiter."
+   }
+  },
+  {
+   "v": "20261209c",
+   "notes": {
+    "nl": "Thema's: teksten en citaten als gewone tekst, mooiere layout",
+    "en": "Topics: verses and quotes as plain text, nicer layout",
+    "es": "Temas: versículos y citas como texto, mejor diseño",
+    "de": "Themen: Verse und Zitate als einfacher Text, schöneres Layout"
+   }
+  },
   {
    "v": "20261209c",
    "notes": {
