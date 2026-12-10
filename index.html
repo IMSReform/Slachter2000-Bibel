@@ -36277,7 +36277,7 @@ function openPres(kind,i){
      rv.style.display='none';ans.style.display='block';
     }
     q.o.forEach(function(op,k){
-     var b=css(T1(String.fromCharCode(65+k)+'. '+op,18,'padding:12px 14px;margin-bottom:10px;border:1.5px solid rgba(255,255,255,.28);border-radius:12px;font-family:Roboto,system-ui,sans-serif;cursor:pointer'));
+     var b=T1(String.fromCharCode(65+k)+'. '+op,21,'padding:12px 14px;margin-bottom:10px;border:1.5px solid rgba(255,255,255,.28);border-radius:12px;font-family:Roboto,system-ui,sans-serif;cursor:pointer');
      b.onclick=function(){finish(k);};ob.push(b);main.appendChild(b);});
     rv.onclick=function(){finish(-1);};
     main.appendChild(rv);main.appendChild(ans);
