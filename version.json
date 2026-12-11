@@ -1,10 +1,10 @@
 {
- "v": "20261211b",
+ "v": "20261211d",
  "notes": {
-  "nl": "Commentaar in de splitscreen (EGW, SDA, AI, notities) als doorlopende tekst; opties in de header; witte hoofdpagina bij splitscreen; instellingen overzichtelijker.",
-  "en": "Commentary in the split screen (EGW, SDA, AI, notes) as continuous text; options in the header; white main page in split screen; tidier settings.",
-  "es": "Comentarios en la pantalla dividida (EGW, SDA, IA, notas) como texto continuo; opciones en el encabezado; página principal blanca en pantalla dividida; ajustes más ordenados.",
-  "de": "Kommentare im Split-Screen (EGW, SDA, KI, Notizen) als Fließtext; Optionen in der Kopfzeile; weiße Hauptseite im Split-Screen; übersichtlichere Einstellungen."
+  "nl": "Commentaar-tabs: alle namen wit, gekozen tab met donkerblauwe achtergrond.",
+  "en": "Commentary tabs: all names white, selected tab on a darker blue background.",
+  "es": "Pestañas de comentarios: todos los nombres en blanco, la seleccionada sobre fondo azul más oscuro.",
+  "de": "Kommentar-Tabs: alle Namen weiß, die gewählte auf dunklerem Blau."
  },
  "log": [
   {
@@ -140,6 +140,24 @@
     "en": "EGW quote titles now use the same green heading style as the SSL.",
     "es": "Los títulos de las citas de EGW usan el mismo encabezado verde que la ELS.",
     "de": "Titel von EGW-Zitaten haben jetzt dieselbe grüne Überschrift wie die SSL."
+   }
+  },
+  {
+   "v": "20261211b",
+   "notes": {
+    "nl": "Commentaar in de splitscreen (EGW, SDA, AI, notities) als doorlopende tekst; opties in de header; witte hoofdpagina bij splitscreen; instellingen overzichtelijker.",
+    "en": "Commentary in the split screen (EGW, SDA, AI, notes) as continuous text; options in the header; white main page in split screen; tidier settings.",
+    "es": "Comentarios en la pantalla dividida (EGW, SDA, IA, notas) como texto continuo; opciones en el encabezado; página principal blanca en pantalla dividida; ajustes más ordenados.",
+    "de": "Kommentare im Split-Screen (EGW, SDA, KI, Notizen) als Fließtext; Optionen in der Kopfzeile; weiße Hauptseite im Split-Screen; übersichtlichere Einstellungen."
+   }
+  },
+  {
+   "v": "20261211c",
+   "notes": {
+    "nl": "Nieuw: SDA-commentaar op Johannes (Engels) met inleiding (Nederlands/Engels).",
+    "en": "New: SDA Bible Commentary on John with introduction.",
+    "es": "Nuevo: Comentario Bíblico ASD de Juan con introducción.",
+    "de": "Neu: Adventistischer Bibelkommentar zu Johannes mit Einleitung (Englisch)."
    }
   }
  ]
