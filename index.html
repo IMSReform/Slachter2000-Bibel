@@ -32642,7 +32642,7 @@ function buildAC(el,vi,bi,ci,txt){
  var sdabcWrap=mk('div','');sdabcWrap.style.cssText='font-family:Roboto,system-ui,sans-serif;font-size:var(--cfs,14px);line-height:1.8;color:var(--ink1)';
  if(sdabcTitle){
  var sdabcTitleEl=mk('div','');
- sdabcTitleEl.style.cssText='font-size:13px;font-weight:800;color:var(--ink,#1b3b4d);text-transform:uppercase;letter-spacing:.8px;margin-bottom:6px;font-family:Gilroy,sans-serif';
+ sdabcTitleEl.style.cssText='font-size:var(--cfs,14px);font-weight:800;color:var(--ink,#1b3b4d);text-transform:none;letter-spacing:0;margin-bottom:4px;font-family:Roboto,system-ui,sans-serif;line-height:1.8';
  sdabcTitleEl.textContent=sdabcTitle;
  sdabcWrap.appendChild(sdabcTitleEl);
  }
@@ -38604,6 +38604,20 @@ function initTextSelection(){
  setTimeout(function(){try{if(anchor.parentNode)anchor.parentNode.removeChild(anchor);}catch(e){}},200);return;}
  }
  }catch(xe){}
+ // Selection inside a split-pane verse, or inside commentary text rendered in the split/main pane
+ try{
+ var _sv=el.closest?el.closest('#splitPane .vrow[data-vi]'):null;
+ var _cv=(!_sv&&el.closest)?el.closest('[data-cvi]'):null;
+ var _hit=_sv||_cv;
+ if(_hit){
+  var _isp=!!(_hit.closest&&_hit.closest('#splitPane'));
+  var _sb=(_isp&&typeof SPLIT_BI!=='undefined'&&SPLIT_BI>=0)?SPLIT_BI:CUR.bi,_sc=(_isp&&typeof SPLIT_CI!=='undefined'&&SPLIT_CI>=0)?SPLIT_CI:CUR.ci;
+  var _si=parseInt(_sv?_sv.dataset.vi:_cv.dataset.cvi);
+  if(!isNaN(_si)){_egwSel=null;
+   if(HL_MODE&&_sv){applyHlAuto(_sb,_sc,_si,selectedText);}else{showVAM(_sb,_sc,_si,selectedText,anchor,null);}
+   setTimeout(function(){try{if(anchor.parentNode)anchor.parentNode.removeChild(anchor);}catch(e){}},200);return;}
+ }
+ }catch(spErr){}
  // Check if selection is in a verse row OR inline accordion
  var row=el;
  try{
@@ -39201,10 +39215,10 @@ function renderSplitCmnt(vDiv,bi,ci){
  items.forEach(function(it){
  if(it.vi!==last){
  var h=mk('div','sc-vref');h.style.cssText='margin:'+(last<0?'0':'22px')+' 0 6px;font-size:17px;font-weight:900;font-family:Gilroy,sans-serif;letter-spacing:.2px;color:var(--teal2)';
- h.textContent=locBookName(bi)+' '+(ci+1)+':'+(it.vi+1);body.appendChild(h);last=it.vi;
+ h.textContent=locBookName(bi)+' '+(ci+1)+':'+(it.vi+1);h.dataset.cvi=it.vi;body.appendChild(h);last=it.vi;
  }
- if(it.title){var t=mk('div','');t.style.cssText='font-size:13px;font-weight:800;color:'+(src==='sda'?'var(--ink,#1b3b4d)':'var(--teal2)')+';text-transform:uppercase;letter-spacing:.8px;margin:10px 0 3px;font-family:Gilroy,sans-serif';t.textContent=it.title;body.appendChild(t);}
- it.text.split(/\n\n+/).forEach(function(par){par=par.trim();if(!par)return;var p=mk('p','');p.style.cssText='margin:0 0 8px;white-space:pre-line';p.textContent=par;if(src==='sda'&&window.sdaLead)window.sdaLead(p);body.appendChild(p);});
+ if(it.title){var t=mk('div','');t.style.cssText=(src==='sda'?'font-size:var(--cfs,15px);font-weight:800;color:var(--ink,#1b3b4d);text-transform:none;letter-spacing:0;margin:10px 0 3px;font-family:Roboto,system-ui,sans-serif;line-height:1.75':'font-size:13px;font-weight:800;color:var(--teal2);text-transform:uppercase;letter-spacing:.8px;margin:10px 0 3px;font-family:Gilroy,sans-serif');t.textContent=it.title;t.dataset.cvi=it.vi;body.appendChild(t);}
+ it.text.split(/\n\n+/).forEach(function(par){par=par.trim();if(!par)return;var p=mk('p','');p.style.cssText='margin:0 0 8px;white-space:pre-line';p.textContent=par;p.dataset.cvi=it.vi;if(src==='sda'&&window.sdaLead)window.sdaLead(p);body.appendChild(p);});
  });
  try{linkifyRefs(body);}catch(e){}
 }
@@ -47143,7 +47157,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261212l';
+var BUILD='20261212n';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
