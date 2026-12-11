@@ -1,10 +1,10 @@
 {
- "v": "20261212a",
+ "v": "20261212b",
  "notes": {
-  "nl": "SDA-commentaar en intro van de oudere OT-boeken netjes opnieuw opgemaakt (geen harde regelafbrekingen meer).",
-  "en": "SDA commentary and intros of the earlier OT books reformatted (no more hard line breaks).",
-  "es": "Comentario e introducciones reformateados (sin saltos de línea duros).",
-  "de": "Kommentar und Einleitungen neu formatiert (keine harten Zeilenumbrüche)."
+  "nl": "Commentaar in hoofdscherm (header-knop)",
+  "en": "Commentary in main screen (header button)",
+  "es": "Comentarios en pantalla principal",
+  "de": "Kommentar im Hauptbildschirm"
  },
  "log": [
   {
