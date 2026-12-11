@@ -1,10 +1,10 @@
 {
- "v": "20261211o",
+ "v": "20261211p",
  "notes": {
-  "nl": "Nieuw: SDA-commentaar (Engels) en intro (Engels) voor Psalmen, Jesaja, Jeremia, Klaagliederen en Ezechiël.",
-  "en": "New: SDA Bible Commentary and introductions for Psalms, Isaiah, Jeremiah, Lamentations and Ezekiel.",
-  "es": "Nuevo: Comentario Bíblico ASD e introducciones de Salmos, Isaías, Jeremías, Lamentaciones y Ezequiel.",
-  "de": "Neu: Adventistischer Bibelkommentar und Einleitungen zu Psalmen, Jesaja, Jeremia, Klagelieder und Hesekiel."
+  "nl": "Nieuw: Hooglied met SDA-commentaar en intro; Nederlandse intro voor Psalmen, Hooglied, Jesaja, Jeremia, Klaagliederen en Ezechiël.",
+  "en": "New: Song of Solomon commentary and intro; Dutch introductions for Psalms, Song of Solomon, Isaiah, Jeremiah, Lamentations, Ezekiel.",
+  "es": "Nuevo: Cantares con comentario e introducción; introducciones en neerlandés.",
+  "de": "Neu: Hohelied mit Kommentar und Einleitung."
  },
  "log": [
   {
@@ -257,6 +257,15 @@
     "en": "New: SDA Bible Commentary and introductions for Acts through Revelation (except 2 Thessalonians), extra topics under Background.",
     "es": "Nuevo: Comentario Bíblico ASD e introducciones de Hechos a Apocalipsis (excepto 2 Tesalonicenses), temas extra en Antecedentes.",
     "de": "Neu: Adventistischer Bibelkommentar und Einleitungen von Apostelgeschichte bis Offenbarung (außer 2. Thessalonicher), Zusatzthemen unter Hintergrund."
+   }
+  },
+  {
+   "v": "20261211o",
+   "notes": {
+    "nl": "Nieuw: SDA-commentaar (Engels) en intro (Engels) voor Psalmen, Jesaja, Jeremia, Klaagliederen en Ezechiël.",
+    "en": "New: SDA Bible Commentary and introductions for Psalms, Isaiah, Jeremiah, Lamentations and Ezekiel.",
+    "es": "Nuevo: Comentario Bíblico ASD e introducciones de Salmos, Isaías, Jeremías, Lamentaciones y Ezequiel.",
+    "de": "Neu: Adventistischer Bibelkommentar und Einleitungen zu Psalmen, Jesaja, Jeremia, Klagelieder und Hesekiel."
    }
   }
  ]
