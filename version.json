@@ -1,10 +1,10 @@
 {
- "v": "20261210y",
+ "v": "20261211a",
  "notes": {
-  "nl": "Update-melding toont nu alle wijzigingen sinds jouw laatste update.",
-  "en": "The update notice now lists all changes since your last update.",
-  "es": "El aviso de actualización muestra ahora todos los cambios desde tu última actualización.",
-  "de": "Die Update-Meldung zeigt jetzt alle Änderungen seit deinem letzten Update."
+  "nl": "Titels van EGW-citaten hebben nu dezelfde groene kop als de SSL.",
+  "en": "EGW quote titles now use the same green heading style as the SSL.",
+  "es": "Los títulos de las citas de EGW usan el mismo encabezado verde que la ELS.",
+  "de": "Titel von EGW-Zitaten haben jetzt dieselbe grüne Überschrift wie die SSL."
  },
  "log": [
   {
@@ -123,6 +123,15 @@
    "en": "• Bible maps: 15 new story maps (e.g. Gideon, Samson, Deborah, Elisha, Joshua at Gibeon, Jesus and the Samaritan woman, Emmaus, Antioch)",
    "es": "• Mapas bíblicos: 15 nuevos mapas de relatos (Gedeón, Sansón, Débora, Eliseo, Josué en Gabaón, Jesús y la samaritana, Emaús, Antioquía)",
    "de": "• Bibelkarten: 15 neue Geschichtenkarten (u. a. Gideon, Simson, Debora, Elisa, Josua bei Gibeon, Jesus und die Samariterin, Emmaus, Antiochia)"
+  },
+  {
+   "v": "20261210y",
+   "notes": {
+    "nl": "Update-melding toont nu alle wijzigingen sinds jouw laatste update.",
+    "en": "The update notice now lists all changes since your last update.",
+    "es": "El aviso de actualización muestra ahora todos los cambios desde tu última actualización.",
+    "de": "Die Update-Meldung zeigt jetzt alle Änderungen seit deinem letzten Update."
+   }
   }
  ]
 }
