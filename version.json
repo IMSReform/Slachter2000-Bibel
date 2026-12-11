@@ -1,10 +1,10 @@
 {
- "v": "20261212b",
+ "v": "20261212k",
  "notes": {
-  "nl": "Commentaar in hoofdscherm (header-knop)",
-  "en": "Commentary in main screen (header button)",
-  "es": "Comentarios en pantalla principal",
-  "de": "Kommentar im Hauptbildschirm"
+  "nl": "SDA-commentaar: trefwoorden vet in donkerblauw, vers turquoise",
+  "en": "SDA commentary: key phrases bold dark blue, verse in turquoise",
+  "es": "Comentario ASD: frases clave en negrita azul oscuro, versículo turquesa",
+  "de": "SDA-Kommentar: Stichwörter fett dunkelblau, Vers türkis"
  },
  "log": [
   {
