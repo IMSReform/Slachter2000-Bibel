@@ -39158,7 +39158,7 @@ function setSplitCmntSrc(x){_splitCmntSrc=x;var m=ge('splitTransMenu');if(m)m.st
  updateSplitIslandLabel();syncSplitMenu();if(splitActive)renderSplit();}
 function renderSplitCmnt(vDiv,bi,ci){
  var tabs=[['egw','EGW'],['sda','SDA'],['ai',_splitCmntLbl('ai')],['notes',_splitCmntLbl('notes')]];
- var bar=mk('div','');bar.style.cssText='position:sticky;top:0;z-index:3;display:flex;padding:0 12px;background:#5ebeb4;border-bottom:1px solid #4a4f55';
+ var bar=mk('div','');bar.style.cssText='display:none';
  tabs.forEach(function(t){
  var b=mk('button','');b.textContent=t[1];
  var on=_splitCmntSrc===t[0];
@@ -47133,7 +47133,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261211v';
+var BUILD='20261211y';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
@@ -47244,6 +47244,10 @@ var saved='serif';try{saved=localStorage.getItem(KEY)||'serif';}catch(e){}
 cur=saved;
 row();setTimeout(row,1500);
 if(saved==='sans'){apply('sans');setTimeout(function(){apply('sans');},1800);}
+(function(){var t=null;function re(){if(cur!=='sans')return;clearTimeout(t);t=setTimeout(function(){try{apply('sans');}catch(e){}},500);}
+try{new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++){var n=a[j];if(n.nodeType===1&&(n.tagName==='STYLE'||n.tagName==='LINK')&&n.id!=='fontSansCss'){re();return;}}}}).observe(document.head,{childList:true});}catch(e){}
+window.addEventListener('pageshow',re);document.addEventListener('visibilitychange',function(){if(!document.hidden)re();});
+[3000,6000,10000].forEach(function(ms){setTimeout(re,ms);});})();
 var tl=window.setLang;
 if(typeof tl==='function'){window.setLang=setLang=function(){var r=tl.apply(this,arguments);try{labels();}catch(e){}return r;};}
 window.setAppFont=apply;
@@ -47348,5 +47352,12 @@ function bp(e){if(palm&&e.pointerType==='touch'&&recent()){e.preventDefault();e.
 function bt(e){if(!palm||!recent())return;var t=e.changedTouches&&e.changedTouches[0];if(t&&t.touchType==='stylus')return;if(t&&(t.touchType==='direct'||t.touchType===undefined)){if(e.cancelable)e.preventDefault();e.stopImmediatePropagation()}}
 ['touchstart','touchmove','touchend'].forEach(function(t){document.addEventListener(t,bt,{capture:true,passive:false})});
 lab();sync();})();</script>
+<script>/*MAPCONF*/(function(){var o=window.showBibleMap;if(typeof o!=='function'||o._cf)return;
+function conf(){var p=document.getElementById('bmpanel');if(!p)return;var sc=document.getElementById('chapterScroll'),b=document.body;
+var ok=b.classList.contains('split-on')&&!b.classList.contains('st2')&&Math.min(window.innerWidth,window.innerHeight)>=600&&sc&&sc.offsetParent!==null;
+if(ok){var r=sc.getBoundingClientRect();p.style.left=r.left+'px';p.style.top=r.top+'px';p.style.width=r.width+'px';p.style.height=r.height+'px';}
+else{p.style.left='0';p.style.top='0';p.style.width='100%';p.style.height='100%';}}
+window.showBibleMap=function(){var r=o.apply(this,arguments);try{conf();window.dispatchEvent(new Event('resize'));}catch(e){}return r;};window.showBibleMap._cf=1;
+window.addEventListener('resize',conf,true);})();</script>
 </body>
 </html>

@@ -1,10 +1,10 @@
 {
- "v": "20261211v",
+ "v": "20261211y",
  "notes": {
-  "nl": "Kaartknop (speld) in de koptekst, altijd beschikbaar; Gadarenen/Gerasenen worden nu herkend.",
-  "en": "Map pin button in the header, always available; Gadarenes/Gerasenes now detected.",
-  "es": "Botón de mapa en el encabezado, siempre disponible; se detectan gadarenos/gerasenos.",
-  "de": "Karten-Button in der Kopfzeile; Gadarener/Gerasener werden erkannt."
+  "nl": "Gesplitst scherm: de EGW/SDA/AI/Notities-balk is weg; kies de bron in het pil-menu (dunne scheidingslijn zoals vroeger).",
+  "en": "Split screen: EGW/SDA/AI/Notes bar removed; pick the source in the pill menu (thin divider again).",
+  "es": "Pantalla dividida: se quita la barra EGW/SDA/AI/Notas; elige en el menú.",
+  "de": "Split: Leiste entfernt, Quelle im Menü wählen."
  },
  "log": [
   {
@@ -320,6 +320,33 @@
     "en": "New in Settings: Study/Sabbath School on the left on iPad, and Apple Pencil palm rejection.",
     "es": "Nuevo en Ajustes: Estudio/Escuela Sabática a la izquierda en iPad y rechazo de palma con Apple Pencil.",
     "de": "Neu in Einstellungen: Studium/Sabbatschule links auf dem iPad und Handballenschutz mit Apple Pencil."
+   }
+  },
+  {
+   "v": "20261211v",
+   "notes": {
+    "nl": "Kaartknop (speld) in de koptekst, altijd beschikbaar; Gadarenen/Gerasenen worden nu herkend.",
+    "en": "Map pin button in the header, always available; Gadarenes/Gerasenes now detected.",
+    "es": "Botón de mapa en el encabezado, siempre disponible; se detectan gadarenos/gerasenos.",
+    "de": "Karten-Button in der Kopfzeile; Gadarener/Gerasener werden erkannt."
+   }
+  },
+  {
+   "v": "20261211w",
+   "notes": {
+    "nl": "Sans-serif blijft nu actief, ook na een update (wordt opnieuw toegepast als er later stijlen laden).",
+    "en": "Sans-serif now stays applied after updates (re-applied when late styles load).",
+    "es": "La fuente sans-serif se mantiene tras actualizar.",
+    "de": "Sans-serif bleibt nach Updates aktiv."
+   }
+  },
+  {
+   "v": "20261211x",
+   "notes": {
+    "nl": "Kaarten openen alleen over het hoofdscherm bij splitscreen (iPad); met studie/Sabbatschool over de Bijbelkant; iPhone volledig scherm.",
+    "en": "Maps open only over the main pane in split view (iPad); over the Bible side with study/Sabbath School; full screen on iPhone.",
+    "es": "Los mapas se abren solo sobre el panel principal en pantalla dividida (iPad).",
+    "de": "Karten öffnen nur über dem Hauptbereich (iPad)."
    }
   }
  ]
