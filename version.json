@@ -1,12 +1,16 @@
 {
- "v": "20261212n",
+ "v": "20261212q",
  "notes": {
-  "nl": "Highlight-opties ook bij selecteren in het tweede scherm en in commentaren",
-  "en": "Highlight options also for text selected in the second pane and in commentary",
-  "es": "Opciones de resaltado también en el segundo panel y comentarios",
-  "de": "Markieroptionen auch im zweiten Fenster und im Kommentar"
+  "nl": "EGW-citaat Marcus 5:6 (DA 337.3) op de juiste plek",
+  "en": "EGW quote at Mark 5:6 (DA 337.3) moved to the right verse",
+  "es": "Cita de EGW en Marcos 5:6 (DA 337.3) en el versículo correcto",
+  "de": "EGW-Zitat bei Markus 5:6 (DA 337.3)"
  },
  "log": [
+  {
+   "v": "20261212q",
+   "nl": "EGW-citaat Marcus 5:6 (DA 337.3) op de juiste plek"
+  },
   {
    "v": "20261210x01",
    "notes": {
