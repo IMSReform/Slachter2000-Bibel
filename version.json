@@ -1,12 +1,18 @@
 {
  "v": "20261215zzzo",
  "notes": {
-  "nl": "Presenteren: doorlopende grote tekst voor de Conflict-serie en commentaar (zoals bij de Bijbel); de melding om je telefoon te draaien is weg. Pen: opties staan nu als klein rondje (tik = volledige balk; tijdens het tekenen klapt het weer in), met nieuwe markeerstift en ongedaan maken.",
-  "en": "Presenting: continuous large text for the Conflict Series and commentary (like the Bible); the rotate-your-phone message is gone. Pen: options now sit in a small round button (tap = full bar; it collapses while you draw), with a new highlighter and undo.",
-  "es": "Presentar: texto grande continuo para la serie El Gran Conflicto y comentarios (como la Biblia); se quitó el aviso de girar el teléfono. Lápiz: las opciones están en un botón redondo pequeño (toca = barra completa; se contrae al dibujar), con marcador nuevo y deshacer.",
-  "de": "Präsentieren: Hinweis zum Drehen des Telefons entfernt; Stift: Optionen als kleiner runder Knopf, neu: Textmarker und Rückgängig."
+  "nl": "Kleinere, wieder zwarte kleurkiezer op de computer; kiezerknoppen in één stijl.",
+  "en": "Smaller black colour menu on computer; picker buttons share one style.",
+  "es": "Smaller black colour menu on computer; picker buttons share one style.",
+  "de": "Neu: Kleinere, wieder schwarze Farbauswahl am Computer; die Buchauswahl-Schaltflächen haben jetzt einen einheitlichen Stil."
  },
  "log": [
+  {
+   "nl": "Presenteren: doorlopende grote tekst voor de Conflict-serie en commentaar (zoals bij de Bijbel); de melding om je telefoon te draaien is weg. Pen: opties staan nu als klein rondje (tik = volledige balk; tijdens het tekenen klapt het weer in), met nieuwe markeerstift en ongedaan maken.",
+   "en": "Presenting: continuous large text for the Conflict Series and commentary (like the Bible); the rotate-your-phone message is gone. Pen: options now sit in a small round button (tap = full bar; it collapses while you draw), with a new highlighter and undo.",
+   "es": "Presentar: texto grande continuo para la serie El Gran Conflicto y comentarios (como la Biblia); se quitó el aviso de girar el teléfono. Lápiz: las opciones están en un botón redondo pequeño (toca = barra completa; se contrae al dibujar), con marcador nuevo y deshacer.",
+   "de": "Präsentieren: Hinweis zum Drehen des Telefons entfernt; Stift: Optionen als kleiner runder Knopf, neu: Textmarker und Rückgängig."
+  },
   {
    "nl": "Nieuw: knop \"verzen kiezen\" (kader met pijltje, bovenaan) — tik op verzen om ze te selecteren en toe te voegen aan het studiebord; tik nog een vers voor een bereik. Zelfde als in de Spaanse app.",
    "en": "New: \"select verses\" button (box with arrow, at the top) — tap verses to select them and add to the study board; tap another for a range. Same as in the Spanish app.",
