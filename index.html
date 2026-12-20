@@ -45464,8 +45464,8 @@ renderStudyRead=window.renderStudyRead=function(){var r=oRSR.apply(this,argument
 function wide(){return window.matchMedia&&window.matchMedia('(min-width:760px)').matches&&!document.body.classList.contains('st2');}
 function curBi(){return (_pickerCtx==='cmnt')?cmntBi:CUR.bi;}
 function seg(mode,bi){var body=ge('pickerBody');var d=mk('div','pick-seg');
-var b1=mk('button',mode==='book'?'on':'');b1.textContent=_X('Choose book','Elegir libro');
-var b2=mk('button',mode==='chap'?'on':'');b2.textContent=_X('Choose chapter','Elegir cap\u00edtulo')+' \u00b7 '+locBookAbbr(BOOKS[bi]);
+var b1=mk('button',mode==='book'?'on':'');b1.textContent=_X('Choose book','Elegir libro','Boek kiezen','Buch w\u00e4hlen');
+var b2=mk('button',mode==='chap'?'on':'');b2.textContent=_X('Choose chapter','Elegir cap\u00edtulo','Hoofdstuk kiezen','Kapitel w\u00e4hlen')+' \u00b7 '+locBookAbbr(BOOKS[bi]);
 b1.onclick=function(){ge('pickerTitle').textContent=T('pick_book');renderPickerBooks();};
 b2.onclick=function(){ge('pickerTitle').textContent=locBookName(BOOKS[bi]);renderPickerChaps(bi);};
 d.appendChild(b1);d.appendChild(b2);var tr=body.querySelector('.tchip-row');if(tr&&tr.parentNode===body)body.insertBefore(d,tr.nextSibling);else body.insertBefore(d,body.firstChild);}
@@ -47503,7 +47503,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261215zzzn';
+var BUILD='20261215zzzo';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
@@ -48927,5 +48927,6 @@ addBtns();setTimeout(addBtns,500);
 #vamp-more .vam-div{background:rgba(255,255,255,.15)!important}
 #vamp .vam-pill,#vamp .vam-pill-hl{width:34px;height:34px}#vamp .vam-pill-hl{width:24px;height:24px}#vamp .vam-pill svg{width:18px;height:18px}#vamp .vam-st i{width:26px}
 </style>
+<style id="pickstyle">.pick-seg{background:none!important;padding:0!important;gap:6px!important;margin:0 0 12px!important;border-radius:0!important}.pick-seg button{flex:0 0 auto!important;padding:6px 12px!important;border:1px solid var(--paper3,#ccc)!important;border-radius:16px!important;background:var(--paper2,#f3f0ec)!important;color:var(--ink,#222)!important;font:600 12px inherit!important;font-family:inherit!important;box-shadow:none!important}.pick-seg button.on{background:var(--teal2,#1f6f78)!important;border-color:var(--teal2,#1f6f78)!important;color:#fff!important}</style>
 </body>
 </html>
