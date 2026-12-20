@@ -1,10 +1,10 @@
 {
  "v": "20261215zzzo",
  "notes": {
-  "nl": "Kleinere, wieder zwarte kleurkiezer op de computer; kiezerknoppen in één stijl.",
-  "en": "Smaller black colour menu on computer; picker buttons share one style.",
-  "es": "Smaller black colour menu on computer; picker buttons share one style.",
-  "de": "Neu: Kleinere, wieder schwarze Farbauswahl am Computer; die Buchauswahl-Schaltflächen haben jetzt einen einheitlichen Stil."
+  "nl": "Kleurmenu zwart en kleiner; keuzeknoppen (boek/hoofdstuk) in dezelfde stijl.",
+  "en": "Colour menu black and smaller; picker buttons in the same style.",
+  "es": "Menú de colores negro y más pequeño; botones de selección con el mismo estilo.",
+  "de": "Farbmenü schwarz und kleiner; Auswahl-Schaltflächen im gleichen Stil."
  },
  "log": [
   {
