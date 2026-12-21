@@ -1,10 +1,10 @@
 {
- "v": "20261215zzzq",
+ "v": "20261215zzzr",
  "notes": {
-  "nl": "Kleurmenu zwart en kleiner; keuzeknoppen (boek/hoofdstuk) in dezelfde stijl. Instellingen overzichtelijk in categorieën: Uiterlijk, Lezen, Studie & iPad, AI, Drive, Hulp & update. Nieuw: Back-up opslaan/terugzetten (Instellingen → Hulp & update) voor notities en markeringen.",
-  "en": "Colour menu black and smaller; picker buttons in the same style. Settings reorganised into categories: Appearance, Reading, Study & iPad, AI, Drive, Help & update. New: Save/restore backup (Settings → Help & update) for notes and highlights.",
-  "es": "Menú de colores negro y más pequeño; botones de selección con el mismo estilo. Ajustes ordenados en categorías. Nuevo: copia de seguridad (Ajustes → Ayuda y actualización).",
-  "de": "Farbmenü schwarz und kleiner; Auswahl-Schaltflächen im gleichen Stil. Einstellungen in Kategorien geordnet. Neu: Sicherung speichern/wiederherstellen."
+  "nl": "Kleurmenu zwart en kleiner; keuzeknoppen (boek/hoofdstuk) in dezelfde stijl. Instellingen overzichtelijk in categorieën: Uiterlijk, Lezen, Studie & iPad, AI, Drive, Hulp & update. Nieuw: Back-up opslaan/terugzetten (Instellingen → Hulp & update) voor notities en markeringen. Tekst selecteren: de selectie springt nu naar hele woorden (daarna vrij aan te passen met de handvatten).",
+  "en": "Colour menu black and smaller; picker buttons in the same style. Settings reorganised into categories: Appearance, Reading, Study & iPad, AI, Drive, Help & update. New: Save/restore backup (Settings → Help & update) for notes and highlights. Text selection now snaps to whole words (handles stay free).",
+  "es": "Menú de colores negro y más pequeño; botones de selección con el mismo estilo. Ajustes ordenados en categorías. Nuevo: copia de seguridad (Ajustes → Ayuda y actualización). La selección se ajusta a palabras completas (los tiradores siguen libres).",
+  "de": "Farbmenü schwarz und kleiner; Auswahl-Schaltflächen im gleichen Stil. Einstellungen in Kategorien geordnet. Neu: Sicherung speichern/wiederherstellen. Textauswahl rastet auf ganze Wörter ein."
  },
  "log": [
   {
