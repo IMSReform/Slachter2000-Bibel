@@ -1,21 +1,33 @@
 {
- "v": "20261215zzztc",
+ "v": "20261215zzztg",
  "notes": {
   "nl": [
    "EGW-tab: geen tekst \"API binnenkort\" meer wanneer er geen citaat is. Kleurmenu zwart en kleiner; keuzeknoppen (boek/hoofdstuk) in dezelfde stijl. Instellingen overzichtelijk in categorieën: Uiterlijk, Lezen, Studie & iPad, AI, Drive, Hulp & update. Nieuw: Back-up opslaan/terugzetten (Instellingen → Hulp & update) voor notities en markeringen. Tekst selecteren: de selectie springt nu naar hele woorden (daarna vrij aan te passen met de handvatten). Selecteren met de muis: het markeermenu verschijnt pas als je loslaat en verdwijnt zolang je de selectie nog aanpast.",
-   "Sneller opstarten: commentaar en kruisverwijzingen laden nu op de achtergrond; laadpagina op twee regels."
+   "Sneller opstarten: commentaar en kruisverwijzingen laden nu op de achtergrond; laadpagina op twee regels.",
+   "Tekstgrootte: A−/A+ in het V-menu en zoomen met twee vingers.",
+   "AI-zoeken (zonnetje) staat nu alleen in het zoekvenster, niet meer in het V-menu.",
+   "Zoekbalk zichtbaar onder de kopbalk op telefoon."
   ],
   "en": [
    "EGW tab: no more \"API coming soon\" text when there is no quote. Colour menu black and smaller; picker buttons in the same style. Settings reorganised into categories: Appearance, Reading, Study & iPad, AI, Drive, Help & update. New: Save/restore backup (Settings → Help & update) for notes and highlights. Text selection now snaps to whole words (handles stay free). Mouse selection: the highlight menu appears only after you release and hides while you adjust.",
-   "Faster start-up: commentary and cross-references now load in the background; two-line splash."
+   "Faster start-up: commentary and cross-references now load in the background; two-line splash.",
+   "Text size: A−/A+ in the V menu and pinch to zoom.",
+   "AI search (sun icon) is now only in the search bar, no longer in the V menu.",
+   "Search bar now visible below the header on phones."
   ],
   "es": [
    "Pestaña EGW: ya no aparece \"API próximamente\" cuando no hay cita. Menú de colores negro y más pequeño; botones de selección con el mismo estilo. Ajustes ordenados en categorías. Nuevo: copia de seguridad (Ajustes → Ayuda y actualización). La selección se ajusta a palabras completas (los tiradores siguen libres). Selección con ratón: el menú aparece al soltar.",
-   "Inicio más rápido."
+   "Inicio más rápido.",
+   "Tamaño del texto: A−/A+ y pellizcar.",
+   "La búsqueda AI (sol) está ahora solo en la búsqueda.",
+   "La barra de búsqueda ahora se ve bajo el encabezado en el móvil."
   ],
   "de": [
    "EGW-Tab: kein Hinweis \"API folgt\" mehr, wenn es kein Zitat gibt. Farbmenü schwarz und kleiner; Auswahl-Schaltflächen im gleichen Stil. Einstellungen in Kategorien geordnet. Neu: Sicherung speichern/wiederherstellen. Textauswahl rastet auf ganze Wörter ein. Mausauswahl: Menü erscheint erst nach dem Loslassen.",
-   "Schnellerer Start: Kommentar und Querverweise werden jetzt im Hintergrund geladen; Ladeseite zweizeilig."
+   "Schnellerer Start: Kommentar und Querverweise werden jetzt im Hintergrund geladen; Ladeseite zweizeilig.",
+   "Schriftgröße: A−/A+ im V-Menü und Zoomen mit zwei Fingern.",
+   "KI-Suche (Sonne) nur noch in der Suche.",
+   "Suchleiste jetzt unter der Kopfzeile sichtbar."
   ]
  },
  "log": [
