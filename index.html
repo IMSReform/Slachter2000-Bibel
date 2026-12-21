@@ -38594,6 +38594,7 @@ function initTextSelection(){
  if(STRONGS_ON||_spStrSel()) return;
  var sel=window.getSelection();
  if(!sel||sel.isCollapsed||!sel.toString().trim()) return;
+ try{if(sel.rangeCount&&!_selActive)_snapW(sel.getRangeAt(0))}catch(e){}
  var selectedText=sel.toString().trim();
  var node=sel.anchorNode;
  var el=node?(node.nodeType===3?node.parentElement:node):null;
@@ -47521,7 +47522,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261215zzzr';
+var BUILD='20261215zzzs';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
