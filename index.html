@@ -36303,8 +36303,12 @@ function _studyMarkAdded(btn,bi,ci,vi){
 }
 function studyGenId(){return 'c'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);}
 function studyNextCardPos(board){
- var n=board.length;
- return {x:16+(n%4)*164,y:16+Math.floor(n/4)*116};
+ var w=(ge('studyBoardWrap')||{}).clientWidth||0,cols=w?Math.max(1,Math.floor((w-16)/164)):4;
+ for(var i=0;i<400;i++){
+  var p={x:16+(i%cols)*164,y:16+Math.floor(i/cols)*116};
+  if(!board.some(function(c){return Math.abs((c.x||0)-p.x)<70&&Math.abs((c.y||0)-p.y)<70;}))return p;
+ }
+ return {x:16,y:16};
 }
 function studyAddCard(bi,ci,vi){
  var vs=getV(bi,ci);if(!vs)return;
@@ -36346,7 +36350,9 @@ function studyAddNoteCard(){
  if(!_studyBoardOpen)return;
  setTimeout(function(){
  var el=document.querySelector('.study-card[data-id="'+card.id+'"] textarea');
- if(el)el.focus();
+ var cd=document.querySelector('.study-card[data-id="'+card.id+'"]');
+ try{if(cd)cd.scrollIntoView({block:'nearest',inline:'nearest',behavior:'smooth'});}catch(e){}
+ if(el)el.focus({preventScroll:true});
  },60);
 }
 function studyRemoveCard(key,id){
