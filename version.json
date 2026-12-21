@@ -1,1 +1,439 @@
-{"v": "20261215zzzta", "notes": {"nl": "EGW-tab: geen tekst \"API binnenkort\" meer wanneer er geen citaat is. Kleurmenu zwart en kleiner; keuzeknoppen (boek/hoofdstuk) in dezelfde stijl. Instellingen overzichtelijk in categorieën: Uiterlijk, Lezen, Studie & iPad, AI, Drive, Hulp & update. Nieuw: Back-up opslaan/terugzetten (Instellingen → Hulp & update) voor notities en markeringen. Tekst selecteren: de selectie springt nu naar hele woorden (daarna vrij aan te passen met de handvatten). Selecteren met de muis: het markeermenu verschijnt pas als je loslaat en verdwijnt zolang je de selectie nog aanpast.", "en": "EGW tab: no more \"API coming soon\" text when there is no quote. Colour menu black and smaller; picker buttons in the same style. Settings reorganised into categories: Appearance, Reading, Study & iPad, AI, Drive, Help & update. New: Save/restore backup (Settings → Help & update) for notes and highlights. Text selection now snaps to whole words (handles stay free). Mouse selection: the highlight menu appears only after you release and hides while you adjust.", "es": "Pestaña EGW: ya no aparece \"API próximamente\" cuando no hay cita. Menú de colores negro y más pequeño; botones de selección con el mismo estilo. Ajustes ordenados en categorías. Nuevo: copia de seguridad (Ajustes → Ayuda y actualización). La selección se ajusta a palabras completas (los tiradores siguen libres). Selección con ratón: el menú aparece al soltar.", "de": "EGW-Tab: kein Hinweis \"API folgt\" mehr, wenn es kein Zitat gibt. Farbmenü schwarz und kleiner; Auswahl-Schaltflächen im gleichen Stil. Einstellungen in Kategorien geordnet. Neu: Sicherung speichern/wiederherstellen. Textauswahl rastet auf ganze Wörter ein. Mausauswahl: Menü erscheint erst nach dem Loslassen."}, "log": [{"nl": "Presenteren: doorlopende grote tekst voor de Conflict-serie en commentaar (zoals bij de Bijbel); de melding om je telefoon te draaien is weg. Pen: opties staan nu als klein rondje (tik = volledige balk; tijdens het tekenen klapt het weer in), met nieuwe markeerstift en ongedaan maken.", "en": "Presenting: continuous large text for the Conflict Series and commentary (like the Bible); the rotate-your-phone message is gone. Pen: options now sit in a small round button (tap = full bar; it collapses while you draw), with a new highlighter and undo.", "es": "Presentar: texto grande continuo para la serie El Gran Conflicto y comentarios (como la Biblia); se quitó el aviso de girar el teléfono. Lápiz: las opciones están en un botón redondo pequeño (toca = barra completa; se contrae al dibujar), con marcador nuevo y deshacer.", "de": "Präsentieren: Hinweis zum Drehen des Telefons entfernt; Stift: Optionen als kleiner runder Knopf, neu: Textmarker und Rückgängig."}, {"nl": "Nieuw: knop \"verzen kiezen\" (kader met pijltje, bovenaan) — tik op verzen om ze te selecteren en toe te voegen aan het studiebord; tik nog een vers voor een bereik. Zelfde als in de Spaanse app.", "en": "New: \"select verses\" button (box with arrow, at the top) — tap verses to select them and add to the study board; tap another for a range. Same as in the Spanish app.", "es": "Nuevo: botón \"elegir versículos\" (arriba) para seleccionar versículos y añadirlos al tablero de estudio.", "de": "Neu: Taste „Verse wählen“ — Verse antippen und zum Studienbrett hinzufügen."}, {"nl": "Terugknop (vorige plek) heeft nu dezelfde duidelijke stijl als in de Spaanse app.", "en": "The back button (previous place) now has the same clear style as in the Spanish app.", "es": "El botón de volver (lugar anterior) tiene ahora el mismo estilo claro que en la app en español.", "de": "Die Zurück-Taste (vorige Stelle) hat jetzt denselben klaren Stil wie in der spanischen App."}, {"nl": "iPhone/iPad klein: nieuwe kop als pill met verborgen knoppen onder het pijltje, vloeiende overgang naar de statusbalk, dikkere onderbalk, animatie bij verbergen. Markeerpopups met kleuren en onderstreping, sterretje bij kruisverwijzingen, SSL met handvatten bij selectie, pen en donkere modus, minder lege ruimte onderaan lessen, vertalingsnaam op grote schermen, \"Mijn draden\" verwijderd. Parallellen komen als tabel in lessen; het parallel-icoon verbergt zich als er geen ruimte is (te vinden onder kruisverwijzingen).", "en": "Small iPhone/iPad: new pill header with hidden buttons under the arrow, smooth fade into the status bar, thicker bottom bar, hide/show animation. Highlight popups with colours and underline, star on cross-references, SSL with selection handles, pen and dark mode, less empty space at the end of lessons, translation name on wide screens, \"My Threads\" removed. Parallels are added to lessons as a table; the parallel icon hides when there is no room (find it under cross-references).", "es": "iPhone/iPad pequeño: nueva cabecera en píldora con botones ocultos bajo la flecha, transición suave con la barra de estado, barra inferior más gruesa, animación al ocultar/mostrar. Ventanas de resaltado con colores y subrayado, estrella en referencias cruzadas, lecciones con tiradores de selección, lápiz y modo oscuro, menos espacio vacío al final de las lecciones, nombre de la versión en pantallas grandes, se quitó \"Mis hilos\". Los paralelos se añaden como tabla en las lecciones; el icono de paralelos se oculta si no hay espacio (se encuentra en referencias cruzadas).", "de": "Kleines iPhone/iPad: neue Kopfleiste als Pille mit versteckten Tasten unter dem Pfeil, weicher Übergang zur Statusleiste, höhere untere Leiste, Animation beim Ein-/Ausblenden. Markierungs-Popups mit Farben und Unterstreichung, Stern bei Querverweisen, Lektionen mit Auswahlgriffen, Stift und Dunkelmodus, weniger Leerraum am Ende der Lektionen, Übersetzungsname auf großen Bildschirmen, „Mis hilos“ entfernt. Parallelen werden als Tabelle in Lektionen eingefügt; das Parallel-Symbol blendet sich aus, wenn kein Platz ist (unter Querverweisen)."}, {"v": "20261215zzzg", "notes": {"nl": "iPhone/iPad klein: nieuwe kop als pill met grote ‹ ›, pijltje met verborgen knoppen (stem, kaart, Strong, importeren, instellingen), versies en commentaar in de boekkiezer, vloeiende overgang naar de statusbalk, dikkere onderbalk met grotere iconen.", "en": "iPhone: new pill-shaped header with large ‹ ›, a down arrow with hidden buttons (voice, map, Strong's, import, settings), versions and commentary inside the book picker, smooth fade into the status bar, thicker bottom bar with larger icons.", "es": "iPhone: nueva cabecera en forma de píldora con ‹ › grandes, flecha con botones ocultos (voz, mapa, Strong, importar, ajustes), versiones y comentario en el selector de libros, transición suave con la barra de estado, barra inferior más gruesa con iconos más grandes.", "de": "iPhone: neue Kopfleiste als Pille mit großen ‹ ›, Pfeil mit versteckten Tasten (Vorlesen, Karte, Strong, Import, Einstellungen), Versionen und Kommentar in der Buchauswahl, weicher Übergang zur Statusleiste, höhere untere Leiste mit größeren Symbolen."}}, {"v": "20261215zzzc", "notes": {"nl": "Parallellen NT: keuzelijst om naar elke parallel te springen. Kaart: geen ruimtefoto's meer, foto's in- en uitzoomen, geen stadsknoppen bovenaan, gebieden en stammen passen zich aan de gekozen kaart aan; Rashi-nummers en * in het midden van het vers. Nieuw: Inzicht (Rashi-volgorde bij de Sinaï, tekstcorrecties met *), kaartinfo te verslepen, klikbare kolomkoppen in de parallellen, ∥-tekens in het midden van het vers, Rashi-scherm met A−/A+ en jouw lettertype, meldingen passen op de iPhone.", "en": "NT parallels: dropdown to jump to any parallel. Map: no more space photos, zoomable photos, no city buttons at the top, regions and tribes follow the chosen map; Rashi numbers and * centred on the verse. New: Insight (Rashi order at Sinai, text corrections marked with *), draggable map info, clickable column headings in the parallels, ∥ marks centred on the verse, Rashi screen with A−/A+ and your reading font, notifications fit on iPhone.", "es": "Paralelos NT: lista para saltar a cualquier paralelo. Mapa: sin fotos del espacio, fotos con zoom, sin botones de ciudades arriba, regiones y tribus se ajustan al mapa elegido; números de Rashi y * centrados en el versículo. Nuevo: Perspectiva (orden de Rashi en el Sinaí, correcciones de texto con *), información del mapa movible, encabezados de columna clicables en los paralelos, signos ∥ centrados en el versículo, pantalla de Rashi con A−/A+ y tu tipo de letra, avisos que caben en el iPhone.", "de": "NT-Parallelen: Auswahlliste zum Springen zu jeder Parallele. Karte: keine Weltraumfotos mehr, Fotos zoombar, keine Städte-Schaltflächen oben, Gebiete und Stämme folgen der gewählten Karte; Raschi-Nummern und * mittig am Vers. Neu: Einblick (Raschi-Reihenfolge am Sinai, Textkorrekturen mit *), verschiebbare Karteninfo, anklickbare Spaltenüberschriften in den Parallelen, ∥-Zeichen mittig am Vers, Raschi-Ansicht mit A−/A+ und deiner Schrift, Meldungen passen auf das iPhone."}}, {"v": "20261215", "notes": {"nl": "Kaart: geen ruimtefoto's meer, foto's in- en uitzoomen, geen stadsknoppen bovenaan, gebieden en stammen passen zich aan de gekozen kaart aan; Rashi-nummers en * in het midden van het vers. Nieuw: Inzicht (Rashi-volgorde bij de Sinaï, tekstcorrecties met *), kaartinfo te verslepen, klikbare kolomkoppen in de parallellen, ∥-tekens in het midden van het vers, Rashi-scherm met A−/A+ en jouw lettertype, meldingen passen op de iPhone.", "en": "Map: no more space photos, zoomable photos, no city buttons at the top, regions and tribes follow the chosen map; Rashi numbers and * centred on the verse. New: Insight (Rashi order at Sinai, text corrections marked with *), draggable map info, clickable column headings in the parallels, ∥ marks centred on the verse, Rashi screen with A−/A+ and your reading font, notifications fit on iPhone.", "es": "Mapa: sin fotos del espacio, fotos con zoom, sin botones de ciudades arriba, regiones y tribus se ajustan al mapa elegido; números de Rashi y * centrados en el versículo. Nuevo: Perspectiva (orden de Rashi en el Sinaí, correcciones de texto con *), información del mapa movible, encabezados de columna clicables en los paralelos, signos ∥ centrados en el versículo, pantalla de Rashi con A−/A+ y tu tipo de letra, avisos que caben en el iPhone.", "de": "Karte: keine Weltraumfotos mehr, Fotos zoombar, keine Städte-Schaltflächen oben, Gebiete und Stämme folgen der gewählten Karte; Raschi-Nummern und * mittig am Vers. Neu: Einblick (Raschi-Reihenfolge am Sinai, Textkorrekturen mit *), verschiebbare Karteninfo, anklickbare Spaltenüberschriften in den Parallelen, ∥-Zeichen mittig am Vers, Raschi-Ansicht mit A−/A+ und deiner Schrift, Meldungen passen auf das iPhone."}}, {"v": "20261215", "notes": {"nl": "Nieuw: Inzicht (Rashi-volgorde bij de Sinaï, tekstcorrecties met *), kaartinfo te verslepen, klikbare kolomkoppen in de parallellen, ∥-tekens in het midden van het vers, Rashi-scherm met A−/A+ en jouw lettertype, meldingen passen op de iPhone.", "en": "New: Insight (Rashi order at Sinai, text corrections marked with *), draggable map info, clickable column headings in the parallels, ∥ marks centred on the verse, Rashi screen with A−/A+ and your reading font, notifications fit on iPhone.", "es": "Nuevo: Perspectiva (orden de Rashi en el Sinaí, correcciones de texto con *), información del mapa movible, encabezados de columna clicables en los paralelos, signos ∥ centrados en el versículo, pantalla de Rashi con A−/A+ y tu tipo de letra, avisos que caben en el iPhone.", "de": "Neu: Einblick (Raschi-Reihenfolge am Sinai, Textkorrekturen mit *), verschiebbare Karteninfo, anklickbare Spaltenüberschriften in den Parallelen, ∥-Zeichen mittig am Vers, Raschi-Ansicht mit A−/A+ und deiner Schrift, Meldungen passen auf das iPhone."}}, {"v": "20261215", "notes": {"nl": "Parallellen: ✦/≈/∥-tekens bij de evangeliën, Verschillen, Vergelijking-tabel (draaibaar), samenvattingen, markeren in de kolommen; onthoudt je plek beter.", "en": "Parallels: ✦/≈/∥ marks in the Gospels, Differences, Comparison table (rotatable), summaries, highlighting in columns; remembers your place better.", "es": "Paralelos: signos ✦/≈/∥ en los evangelios, Diferencias, tabla de Comparación (girable), resúmenes, resaltado en columnas; recuerda mejor tu posición.", "de": "Parallelen: Zeichen ✦/≈/∥ bei den Evangelien, Unterschiede, Vergleichstabelle (drehbar), Zusammenfassungen, Markieren in Spalten; merkt sich die Position besser."}}, {"v": "20261212q", "nl": "EGW-citaat Marcus 5:6 (DA 337.3) op de juiste plek"}, {"v": "20261212q", "nl": "EGW-citaat Marcus 5:6 (DA 337.3) op de juiste plek"}, {"v": "20261210x01", "notes": {"nl": "Woorden linken is korter: selecteer, Link, selecteer, Link — de draad wordt automatisch gemaakt.", "en": "Linking words is shorter: select, Link, select, Link — the thread is created automatically.", "es": "Vincular palabras es más corto: selecciona, Vincular, selecciona, Vincular — el hilo se crea solo.", "de": "Wörter verknüpfen ist kürzer: markieren, Link, markieren, Link — der Faden entsteht automatisch."}}, {"v": "20261210x02", "notes": {"nl": "Nieuw icoon voor tekst toevoegen aan een studie of S.S. Les.", "en": "New icon for adding text to a study or SS lesson.", "es": "Nuevo icono para añadir texto a un estudio o lección.", "de": "Neues Symbol zum Hinzufügen von Text zu Studie oder Lektion."}}, {"v": "20261210x03", "notes": {"nl": "Vers-popup: de tabbalk (Verwijzingen / EGW / SDABC / AI) blijft altijd zichtbaar; AI-commentaar netter opgemaakt.", "en": "Verse popup: the tab bar (Refs / EGW / SDABC / AI) always stays visible; AI commentary formatted better.", "es": "Ventana del versículo: la barra de pestañas (Refs / EGW / SDABC / IA) siempre visible; comentario IA mejor formateado.", "de": "Vers-Popup: Die Tab-Leiste (Verweise / EGW / SDABC / KI) bleibt sichtbar; KI-Kommentar besser formatiert."}}, {"v": "20261210x04", "notes": {"nl": "Onderwerpen: kaarten in dezelfde stijl als de S.S. Lessen, met Bijbel / EGW tab.", "en": "Topics: cards in the same style as the SS Lessons, with Bible / EGW tab.", "es": "Temas: tarjetas con el mismo estilo que las lecciones, con pestaña Biblia / EGW.", "de": "Themen: Karten im Stil der Lektionen, mit Bibel- / EGW-Reiter."}}, {"v": "20261209c", "notes": {"nl": "Thema's: teksten en citaten als gewone tekst, mooiere layout", "en": "Topics: verses and quotes as plain text, nicer layout", "es": "Temas: versículos y citas como texto, mejor diseño", "de": "Themen: Verse und Zitate als einfacher Text, schöneres Layout"}}, {"v": "20261209c", "notes": {"nl": "Thema's: teksten en citaten als gewone tekst, mooiere layout", "en": "Topics: verses and quotes as plain text, nicer layout", "es": "Temas: versículos y citas como texto, mejor diseño", "de": "Themen: Verse und Zitate als einfacher Text, schöneres Layout"}}, {"v": "20261209a", "nl": "• Op de Mac (muis): tekst selecteren in het splitscreen werkt nu weer", "en": "• On Mac (mouse): selecting text in the split screen works again", "es": "• En Mac (ratón): ya se puede seleccionar texto en la pantalla dividida", "de": "• Am Mac (Maus): Text im Splitscreen lässt sich wieder markieren"}, {"v": "20261208a", "nl": "• Zoeken in commentaren: tik op een resultaat opent nu de juiste kaart, met je zoekwoord gemarkeerd", "en": "• Commentary search: tapping a result now opens the right card with your search word highlighted", "es": "• Búsqueda en comentarios: al tocar un resultado se abre la tarjeta correcta con tu palabra resaltada", "de": "• Suche in Kommentaren: Tippen auf ein Ergebnis öffnet jetzt die richtige Karte mit markiertem Suchwort"}, {"v": "20261206u", "nl": "• Spaanse notities in \"Verborgen Rijkdommen\" vertaald; bijbelboeknamen in de studies nu in jouw taal\n• Kaartknop (pin) verschijnt nu altijd direct bij een hoofdstuk met plaatsen\n• Citaten uit Het Leven van Jezus zijn nu hele alinea's met juiste bronvermelding\n• Bijbelstudies lezen nu als doorlopende tekst; tik op een tekstverwijzing voor een popup met \"Ga naar vers\"\n• Oude Bijbelstudies (3) verwijderd; alleen de complete studies blijven over\n• Titels bij de commentaren in de kleine profeten (Sabbatschool-citaten)\n• Meer commentaar bij Johannes 1–10 in het Nederlands\n• Nieuw: Bijbelstudiehandboek (51 lessen) en Bijbelcursus \"Verborgen Rijkdommen\" (22 lessen) met presenter-modus\n• Meer dan 1000 nieuwe citaten uit Het Leven van Jezus bij de Evangeliën\n• Verbeterde EGW-teksten (minder typefouten)\n• 8 nieuwe kaartverhalen (o.a. geboorte van Jezus, David, Elia) • Presenter: grotere tekst en antwoorden aanklikbaar; rode letters (Jn 12:7) beter; Jn 12:13 hersteld. • Citaten uit De Wens der Eeuwen: eigen titel per citaat, hele alinea’s en paginanummers; korte citaten zonder bron verwijderd (NL).\n• Patriarchen en Profeten: aanvullende citaten bij de verhalen van Genesis t/m 2 Samuël, met titels en paginanummers\n• Profeten en Koningen: aanvullende citaten bij de verhalen van Salomo tot Maleachi, met titels en paginanummers\n• Van Jeruzalem tot Rome: aanvullende citaten bij Handelingen en de brieven, met titels en paginanummers\n• De Grote Strijd: aanvullende citaten bij bijbelteksten (o.a. oorsprong van het kwaad, Satan, Daniël en Openbaring 12–22), met titels en bronnen\n• Bijbelkaarten: 22 nieuwe verhaalkaarten (o.a. Ruth, de ark, Naäman, Ezra en Nehemia, Filippus, Petrus, de zeven gemeenten); route van de wijzen loopt nu van oost naar west", "en": "• Spanish notes in \"Hidden Riches\" translated; Bible book names in the studies now in your language\n• The map pin now always appears right away on chapters with places\n• Desire of Ages quotes are now full paragraphs with exact citations\n• Bible studies now read as flowing text; tap a verse reference for a popup with \"Go to verse\"\n• Removed the 3 old Bible studies; only the complete studies remain\n• Proper titles for the Sabbath School quotes on the minor prophets\n• New: Bible Study Handbook (51 lessons) and Bible Course \"Hidden Riches\" (22 lessons) with Presenter mode\n• 1000+ new quotes from The Desire of Ages on the Gospels\n• Cleaner EGW texts\n• 8 new map stories (birth of Jesus, David, Elijah and more) • Presenter: larger text and clickable answers; red letters (Jn 12:7) improved; Jn 12:13 fixed. • Desire of Ages quotes: own title per quote, whole paragraphs and page numbers.\n• Patriarchs and Prophets: supplementary quotes for the stories from Genesis through 2 Samuel, with titles and page numbers\n• Prophets and Kings: supplementary quotes for the stories from Solomon to Malachi, with titles and page numbers\n• Acts of the Apostles: supplementary quotes for Acts and the epistles, with titles and page numbers\n• The Great Controversy: supplementary quotes at the Bible texts they cite (origin of evil, Satan, Daniel and Revelation 12-22), with titles and sources\n• Bible maps: 22 new story maps (Ruth, the ark, Naaman, Ezra and Nehemiah, Philip, Peter, the seven churches); the wise men now travel from east to west", "es": "• Nuevo: Manual de Estudios Bíblicos (51 lecciones) y Curso Bíblico \"Riquezas Escondidas\" (22 lecciones) con modo presentador\n• Más de 1000 citas nuevas de El Deseado de Todas las Gentes en los Evangelios\n• Textos EGW mejorados\n• 8 nuevas historias en mapas (nacimiento de Jesús, David, Elías y más) • Presenter: larger text and clickable answers; red letters (Jn 12:7) improved; Jn 12:13 fixed. • Citas de El Deseado de Todas las Gentes: título propio, párrafos completos y número de página.\n• Historia de los patriarcas y profetas: citas complementarias para los relatos de Génesis a 2 Samuel, con títulos y páginas\n• Profetas y reyes: citas complementarias para los relatos de Salomón a Malaquías, con títulos y páginas\n• Los hechos de los apóstoles: citas complementarias para Hechos y las epístolas, con títulos y páginas\n• El conflicto de los siglos: citas complementarias junto a los textos bíblicos que citan (origen del mal, Satanás, Daniel y Apocalipsis 12-22), con títulos y fuentes\n• Mapas bíblicos: 22 nuevos mapas de relatos (Rut, el arca, Naamán, Esdras y Nehemías, Felipe, Pedro, las siete iglesias); los magos ahora viajan de oriente a occidente", "de": "• Neu: Bibelstudienhandbuch (51 Lektionen) und Bibelkurs „Verborgene Reichtümer“ (22 Lektionen) mit Präsentationsmodus\n• Über 1000 neue Zitate aus „Das Leben Jesu“ zu den Evangelien\n• Bereinigte EGW-Texte\n• 8 neue Kartengeschichten (Geburt Jesu, David, Elia u. a.) • Presenter: larger text and clickable answers; red letters (Jn 12:7) improved; Jn 12:13 fixed. • Zitate aus Das Leben Jesu: eigener Titel pro Zitat.\n• Patriarchen und Propheten: ergänzende Zitate zu den Geschichten von 1. Mose bis 2. Samuel, mit Titeln und Seitenzahlen\n• Propheten und Könige: ergänzende Zitate zu den Geschichten von Salomo bis Maleachi, mit Titeln und Seitenzahlen\n• Das Wirken der Apostel: ergänzende Zitate zur Apostelgeschichte und den Briefen, mit Titeln und Seitenzahlen\n• Der große Kampf: ergänzende Zitate bei den zitierten Bibeltexten (Ursprung des Bösen, Satan, Daniel und Offenbarung 12-22), mit Titeln und Quellen\n• Bibelkarten: 22 neue Geschichtskarten (Rut, die Lade, Naaman, Esra und Nehemia, Philippus, Petrus, die sieben Gemeinden); die Weisen reisen jetzt von Osten nach Westen"}, {"v": "20261206v", "nl": "• Schermvulling op iPhone/iPad stabieler (onder- en bovenrand)", "en": "• More stable screen fit on iPhone/iPad (top and bottom edges)", "es": "• Ajuste de pantalla más estable en iPhone/iPad (bordes superior e inferior)", "de": "• Stabilere Bildschirmanpassung auf iPhone/iPad (oberer und unterer Rand)"}, {"v": "20261206x", "nl": "• Updatemelding toont voortaan alleen wat nieuw is sinds jouw versie", "en": "• Update notice now lists only what is new since your version", "es": "• El aviso de actualización muestra solo las novedades desde tu versión", "de": "• Update-Hinweis zeigt nur noch Neuerungen seit deiner Version"}, {"v": "20261206z", "nl": "• Onderkant van het scherm vult nu tot de rand (iPhone)", "en": "• Bottom of the screen now fills to the edge (iPhone)", "es": "• La parte inferior de la pantalla llena hasta el borde (iPhone)", "de": "• Unterer Bildschirmrand wird jetzt ausgefüllt (iPhone)"}, {"v": "20261206zc", "nl": "• Scherm vult nu ook onderaan tot de rand (net als de andere apps)", "en": "• Screen now fills to the bottom edge too (like the other apps)", "es": "• La pantalla también llena hasta el borde inferior (como las otras apps)", "de": "• Bildschirm füllt jetzt auch unten bis zum Rand (wie die anderen Apps)"}, {"v": "20261206zd", "nl": "• Navigatiebalk iets lager op het scherm", "en": "• Navigation bar slightly lower on the screen", "es": "• Barra de navegación un poco más abajo", "de": "• Navigationsleiste etwas weiter unten"}, {"v": "20261207a", "nl": "• Bijbelkaarten: 15 nieuwe verhaalkaarten (o.a. Gideon, Simson, Debora, Elisa, Jozua bij Gibeon, Jezus en de Samaritaanse vrouw, Emmaüs, Antiochië)", "en": "• Bible maps: 15 new story maps (e.g. Gideon, Samson, Deborah, Elisha, Joshua at Gibeon, Jesus and the Samaritan woman, Emmaus, Antioch)", "es": "• Mapas bíblicos: 15 nuevos mapas de relatos (Gedeón, Sansón, Débora, Eliseo, Josué en Gabaón, Jesús y la samaritana, Emaús, Antioquía)", "de": "• Bibelkarten: 15 neue Geschichtenkarten (u. a. Gideon, Simson, Debora, Elisa, Josua bei Gibeon, Jesus und die Samariterin, Emmaus, Antiochia)"}, {"v": "20261210y", "notes": {"nl": "Update-melding toont nu alle wijzigingen sinds jouw laatste update.", "en": "The update notice now lists all changes since your last update.", "es": "El aviso de actualización muestra ahora todos los cambios desde tu última actualización.", "de": "Die Update-Meldung zeigt jetzt alle Änderungen seit deinem letzten Update."}}, {"v": "20261211a", "notes": {"nl": "Titels van EGW-citaten hebben nu dezelfde groene kop als de SSL.", "en": "EGW quote titles now use the same green heading style as the SSL.", "es": "Los títulos de las citas de EGW usan el mismo encabezado verde que la ELS.", "de": "Titel von EGW-Zitaten haben jetzt dieselbe grüne Überschrift wie die SSL."}}, {"v": "20261211b", "notes": {"nl": "Commentaar in de splitscreen (EGW, SDA, AI, notities) als doorlopende tekst; opties in de header; witte hoofdpagina bij splitscreen; instellingen overzichtelijker.", "en": "Commentary in the split screen (EGW, SDA, AI, notes) as continuous text; options in the header; white main page in split screen; tidier settings.", "es": "Comentarios en la pantalla dividida (EGW, SDA, IA, notas) como texto continuo; opciones en el encabezado; página principal blanca en pantalla dividida; ajustes más ordenados.", "de": "Kommentare im Split-Screen (EGW, SDA, KI, Notizen) als Fließtext; Optionen in der Kopfzeile; weiße Hauptseite im Split-Screen; übersichtlichere Einstellungen."}}, {"v": "20261211c", "notes": {"nl": "Nieuw: SDA-commentaar op Johannes (Engels) met inleiding (Nederlands/Engels).", "en": "New: SDA Bible Commentary on John with introduction.", "es": "Nuevo: Comentario Bíblico ASD de Juan con introducción.", "de": "Neu: Adventistischer Bibelkommentar zu Johannes mit Einleitung (Englisch)."}}, {"v": "20261211d", "notes": {"nl": "Commentaar-tabs: alle namen wit, gekozen tab met donkerblauwe achtergrond.", "en": "Commentary tabs: all names white, selected tab on a darker blue background.", "es": "Pestañas de comentarios: todos los nombres en blanco, la seleccionada sobre fondo azul más oscuro.", "de": "Kommentar-Tabs: alle Namen weiß, die gewählte auf dunklerem Blau."}}, {"v": "20261211e", "notes": {"nl": "Nieuw: SDA-commentaar op Matteüs (Engels), intro in het Nederlands, extra onderwerpen onder Achtergrond.", "en": "New: SDA Bible Commentary on Matthew, introduction, and extra topics under Background.", "es": "Nuevo: Comentario Bíblico ASD de Mateo, introducción y temas extra en Antecedentes.", "de": "Neu: Adventistischer Bibelkommentar zu Matthäus, Einleitung und Zusatzthemen unter Hintergrund."}}, {"v": "20261211f", "notes": {"nl": "Commentaar-tabbalk: felle turquoise, gekozen tab oranje, dunne donkergrijze lijn.", "en": "Commentary tab bar: vivid teal, selected tab orange, thin dark-grey line.", "es": "Barra de pestañas: turquesa vivo, pestaña seleccionada naranja, línea gris oscura fina.", "de": "Kommentar-Tableiste: kräftiges Türkis, gewählter Tab orange, dünne dunkelgraue Linie."}}, {"v": "20261211g", "notes": {"nl": "Achtergrond bij Matteüs toont alleen de eigen onderwerpen (geen heiligdom-kaarten).", "en": "Background for Matthew shows only its own topics (no sanctuary cards).", "es": "Antecedentes de Mateo muestra solo sus propios temas.", "de": "Hintergrund bei Matthäus zeigt nur die eigenen Themen."}}, {"v": "20261211h", "notes": {"nl": "Achtergrond: eigen onderwerpen van het boek komen bovenaan, heiligdom-kaarten blijven.", "en": "Background: the book’s own topics appear first, sanctuary cards stay.", "es": "Antecedentes: los temas del libro van primero; las tarjetas del santuario se mantienen.", "de": "Hintergrund: die Themen des Buches zuerst, Heiligtumskarten bleiben."}}, {"v": "20261211i", "notes": {"nl": "Nieuw: SDA-commentaar op Markus (Engels), intro in het Nederlands, extra onderwerpen onder Achtergrond.", "en": "New: SDA Bible Commentary on Markus, introduction, and extra topics under Background.", "es": "Nuevo: Comentario Bíblico ASD de Markus, introducción y temas extra en Antecedentes.", "de": "Neu: Adventistischer Bibelkommentar zu Markus, Einleitung und Zusatzthemen unter Hintergrund."}}, {"v": "20261211j", "notes": {"nl": "Nieuw: SDA-commentaar op Lukas (Engels), intro in het Nederlands, extra onderwerpen onder Achtergrond.", "en": "New: SDA Bible Commentary on Lukas, introduction, and extra topics under Background.", "es": "Nuevo: Comentario Bíblico ASD de Lukas, introducción y temas extra en Antecedentes.", "de": "Neu: Adventistischer Bibelkommentar zu Lukas, Einleitung und Zusatzthemen unter Hintergrund."}}, {"v": "20261211k", "notes": {"nl": "Splitscreen onthoudt de inhoud (vertaling of commentaar en gekozen tab), niet of hij open is.", "en": "Split screen remembers its content (translation or commentary and tab), not whether it is open.", "es": "La pantalla dividida recuerda su contenido (traducción o comentario y pestaña).", "de": "Der geteilte Bildschirm merkt sich den Inhalt (Übersetzung oder Kommentar und Tab)."}}, {"v": "20261211l", "notes": {"nl": "Achtergrond: 6 artikelen (tussentestamentaire periode, Romeinse geschiedenis, vroege kerk, evangelieharmonie, middeleeuwse kerk, Patmos) per thema met \"Toon meer\", bij alle NT-boeken.", "en": "Background: 6 articles (between the Testaments, Roman history, early church, gospel harmony, medieval church, Patmos) by theme with \"Show more\", for all NT books.", "es": "Antecedentes: 6 artículos por temas con \"Mostrar más\" en todos los libros del NT.", "de": "Hintergrund: 6 Artikel nach Themen mit \"Mehr anzeigen\" bei allen NT-Büchern."}}, {"v": "20261211m", "notes": {"nl": "Gekozen commentaar-tab: donkerblauw.", "en": "Selected commentary tab: dark blue.", "es": "Pestaña de comentario seleccionada: azul oscuro.", "de": "Gewählter Kommentar-Tab: dunkelblau."}}, {"v": "20261211n", "notes": {"nl": "Nieuw: SDA-commentaar (Engels) en intro voor Handelingen t/m Openbaring (behalve 2 Tessalonicenzen), extra onderwerpen onder Achtergrond.", "en": "New: SDA Bible Commentary and introductions for Acts through Revelation (except 2 Thessalonians), extra topics under Background.", "es": "Nuevo: Comentario Bíblico ASD e introducciones de Hechos a Apocalipsis (excepto 2 Tesalonicenses), temas extra en Antecedentes.", "de": "Neu: Adventistischer Bibelkommentar und Einleitungen von Apostelgeschichte bis Offenbarung (außer 2. Thessalonicher), Zusatzthemen unter Hintergrund."}}, {"v": "20261211o", "notes": {"nl": "Nieuw: SDA-commentaar (Engels) en intro (Engels) voor Psalmen, Jesaja, Jeremia, Klaagliederen en Ezechiël.", "en": "New: SDA Bible Commentary and introductions for Psalms, Isaiah, Jeremiah, Lamentations and Ezekiel.", "es": "Nuevo: Comentario Bíblico ASD e introducciones de Salmos, Isaías, Jeremías, Lamentaciones y Ezequiel.", "de": "Neu: Adventistischer Bibelkommentar und Einleitungen zu Psalmen, Jesaja, Jeremia, Klagelieder und Hesekiel."}}, {"v": "20261211p", "notes": {"nl": "Nieuw: Hooglied met SDA-commentaar en intro; Nederlandse intro voor Psalmen, Hooglied, Jesaja, Jeremia, Klaagliederen en Ezechiël.", "en": "New: Song of Solomon commentary and intro; Dutch introductions for Psalms, Song of Solomon, Isaiah, Jeremiah, Lamentations, Ezekiel.", "es": "Nuevo: Cantares con comentario e introducción; introducciones en neerlandés.", "de": "Neu: Hohelied mit Kommentar und Einleitung."}}, {"v": "20261211q", "notes": {"nl": "Dunnere EGW/SDA/AI-balk in gesplitst scherm; commentaarvenster verder omhoog te slepen.", "en": "Thinner EGW/SDA/AI bar in split screen; split pane can be dragged higher.", "es": "Barra EGW/SDA/AI más delgada; panel dividido se puede arrastrar más arriba.", "de": "Schmalere EGW/SDA/KI-Leiste; Split-Fenster höher ziehbar."}}, {"v": "20261211r", "notes": {"nl": "\"Mijn notities\" heet nu \"Notities\".", "en": "\"My notes\" renamed \"Notes\".", "es": "\"Mis notas\" ahora \"Notas\".", "de": "\"Meine Notizen\" heißt jetzt \"Notizen\"."}}, {"v": "20261211s", "notes": {"nl": "Correctie: commentaar en intro van Psalmen, Hooglied, Jesaja, Jeremia, Klaagliederen en Ezechiël stonden op de verkeerde plek; nu goed. Nieuw Psalmen-overzicht.", "en": "Fix: Psalms, Isaiah, Jeremiah, Lamentations, Ezekiel data now under the correct books; new Psalms outline.", "es": "Corrección de libros (Salmos, Isaías, Jeremías, Lamentaciones, Ezequiel); nuevo esquema de Salmos.", "de": "Korrektur der Buchzuordnung; neue Psalmen-Übersicht."}}, {"v": "20261211t", "notes": {"nl": "iPad: kop en navigatiebalk blijven zichtbaar bij Sabbatschool in splitscreen.", "en": "iPad: header and nav bar stay visible with Sabbath School in split view.", "es": "iPad: encabezado y barra siempre visibles con Escuela Sabática en pantalla dividida.", "de": "iPad: Kopf- und Navigationsleiste bleiben sichtbar."}}, {"v": "20261211u", "notes": {"nl": "Nieuw in Instellingen: Studie/Sabbatschool links op iPad, en handpalm-bescherming bij Apple Pencil.", "en": "New in Settings: Study/Sabbath School on the left on iPad, and Apple Pencil palm rejection.", "es": "Nuevo en Ajustes: Estudio/Escuela Sabática a la izquierda en iPad y rechazo de palma con Apple Pencil.", "de": "Neu in Einstellungen: Studium/Sabbatschule links auf dem iPad und Handballenschutz mit Apple Pencil."}}, {"v": "20261211v", "notes": {"nl": "Kaartknop (speld) in de koptekst, altijd beschikbaar; Gadarenen/Gerasenen worden nu herkend.", "en": "Map pin button in the header, always available; Gadarenes/Gerasenes now detected.", "es": "Botón de mapa en el encabezado, siempre disponible; se detectan gadarenos/gerasenos.", "de": "Karten-Button in der Kopfzeile; Gadarener/Gerasener werden erkannt."}}, {"v": "20261211w", "notes": {"nl": "Sans-serif blijft nu actief, ook na een update (wordt opnieuw toegepast als er later stijlen laden).", "en": "Sans-serif now stays applied after updates (re-applied when late styles load).", "es": "La fuente sans-serif se mantiene tras actualizar.", "de": "Sans-serif bleibt nach Updates aktiv."}}, {"v": "20261211x", "notes": {"nl": "Kaarten openen alleen over het hoofdscherm bij splitscreen (iPad); met studie/Sabbatschool over de Bijbelkant; iPhone volledig scherm.", "en": "Maps open only over the main pane in split view (iPad); over the Bible side with study/Sabbath School; full screen on iPhone.", "es": "Los mapas se abren solo sobre el panel principal en pantalla dividida (iPad).", "de": "Karten öffnen nur über dem Hauptbereich (iPad)."}}, {"v": "20261211y", "notes": {"nl": "Gesplitst scherm: de EGW/SDA/AI/Notities-balk is weg; kies de bron in het pil-menu (dunne scheidingslijn zoals vroeger).", "en": "Split screen: EGW/SDA/AI/Notes bar removed; pick the source in the pill menu (thin divider again).", "es": "Pantalla dividida: se quita la barra EGW/SDA/AI/Notas; elige en el menú.", "de": "Split: Leiste entfernt, Quelle im Menü wählen."}}]}
+{
+ "v": "20261215zzztb",
+ "notes": {
+  "nl": "EGW-tab: geen tekst \"API binnenkort\" meer wanneer er geen citaat is. Kleurmenu zwart en kleiner; keuzeknoppen (boek/hoofdstuk) in dezelfde stijl. Instellingen overzichtelijk in categorieën: Uiterlijk, Lezen, Studie & iPad, AI, Drive, Hulp & update. Nieuw: Back-up opslaan/terugzetten (Instellingen → Hulp & update) voor notities en markeringen. Tekst selecteren: de selectie springt nu naar hele woorden (daarna vrij aan te passen met de handvatten). Selecteren met de muis: het markeermenu verschijnt pas als je loslaat en verdwijnt zolang je de selectie nog aanpast.",
+  "en": "EGW tab: no more \"API coming soon\" text when there is no quote. Colour menu black and smaller; picker buttons in the same style. Settings reorganised into categories: Appearance, Reading, Study & iPad, AI, Drive, Help & update. New: Save/restore backup (Settings → Help & update) for notes and highlights. Text selection now snaps to whole words (handles stay free). Mouse selection: the highlight menu appears only after you release and hides while you adjust.",
+  "es": "Pestaña EGW: ya no aparece \"API próximamente\" cuando no hay cita. Menú de colores negro y más pequeño; botones de selección con el mismo estilo. Ajustes ordenados en categorías. Nuevo: copia de seguridad (Ajustes → Ayuda y actualización). La selección se ajusta a palabras completas (los tiradores siguen libres). Selección con ratón: el menú aparece al soltar.",
+  "de": "EGW-Tab: kein Hinweis \"API folgt\" mehr, wenn es kein Zitat gibt. Farbmenü schwarz und kleiner; Auswahl-Schaltflächen im gleichen Stil. Einstellungen in Kategorien geordnet. Neu: Sicherung speichern/wiederherstellen. Textauswahl rastet auf ganze Wörter ein. Mausauswahl: Menü erscheint erst nach dem Loslassen."
+ },
+ "log": [
+  {
+   "nl": "Presenteren: doorlopende grote tekst voor de Conflict-serie en commentaar (zoals bij de Bijbel); de melding om je telefoon te draaien is weg. Pen: opties staan nu als klein rondje (tik = volledige balk; tijdens het tekenen klapt het weer in), met nieuwe markeerstift en ongedaan maken.",
+   "en": "Presenting: continuous large text for the Conflict Series and commentary (like the Bible); the rotate-your-phone message is gone. Pen: options now sit in a small round button (tap = full bar; it collapses while you draw), with a new highlighter and undo.",
+   "es": "Presentar: texto grande continuo para la serie El Gran Conflicto y comentarios (como la Biblia); se quitó el aviso de girar el teléfono. Lápiz: las opciones están en un botón redondo pequeño (toca = barra completa; se contrae al dibujar), con marcador nuevo y deshacer.",
+   "de": "Präsentieren: Hinweis zum Drehen des Telefons entfernt; Stift: Optionen als kleiner runder Knopf, neu: Textmarker und Rückgängig."
+  },
+  {
+   "nl": "Nieuw: knop \"verzen kiezen\" (kader met pijltje, bovenaan) — tik op verzen om ze te selecteren en toe te voegen aan het studiebord; tik nog een vers voor een bereik. Zelfde als in de Spaanse app.",
+   "en": "New: \"select verses\" button (box with arrow, at the top) — tap verses to select them and add to the study board; tap another for a range. Same as in the Spanish app.",
+   "es": "Nuevo: botón \"elegir versículos\" (arriba) para seleccionar versículos y añadirlos al tablero de estudio.",
+   "de": "Neu: Taste „Verse wählen“ — Verse antippen und zum Studienbrett hinzufügen."
+  },
+  {
+   "nl": "Terugknop (vorige plek) heeft nu dezelfde duidelijke stijl als in de Spaanse app.",
+   "en": "The back button (previous place) now has the same clear style as in the Spanish app.",
+   "es": "El botón de volver (lugar anterior) tiene ahora el mismo estilo claro que en la app en español.",
+   "de": "Die Zurück-Taste (vorige Stelle) hat jetzt denselben klaren Stil wie in der spanischen App."
+  },
+  {
+   "nl": "iPhone/iPad klein: nieuwe kop als pill met verborgen knoppen onder het pijltje, vloeiende overgang naar de statusbalk, dikkere onderbalk, animatie bij verbergen. Markeerpopups met kleuren en onderstreping, sterretje bij kruisverwijzingen, SSL met handvatten bij selectie, pen en donkere modus, minder lege ruimte onderaan lessen, vertalingsnaam op grote schermen, \"Mijn draden\" verwijderd. Parallellen komen als tabel in lessen; het parallel-icoon verbergt zich als er geen ruimte is (te vinden onder kruisverwijzingen).",
+   "en": "Small iPhone/iPad: new pill header with hidden buttons under the arrow, smooth fade into the status bar, thicker bottom bar, hide/show animation. Highlight popups with colours and underline, star on cross-references, SSL with selection handles, pen and dark mode, less empty space at the end of lessons, translation name on wide screens, \"My Threads\" removed. Parallels are added to lessons as a table; the parallel icon hides when there is no room (find it under cross-references).",
+   "es": "iPhone/iPad pequeño: nueva cabecera en píldora con botones ocultos bajo la flecha, transición suave con la barra de estado, barra inferior más gruesa, animación al ocultar/mostrar. Ventanas de resaltado con colores y subrayado, estrella en referencias cruzadas, lecciones con tiradores de selección, lápiz y modo oscuro, menos espacio vacío al final de las lecciones, nombre de la versión en pantallas grandes, se quitó \"Mis hilos\". Los paralelos se añaden como tabla en las lecciones; el icono de paralelos se oculta si no hay espacio (se encuentra en referencias cruzadas).",
+   "de": "Kleines iPhone/iPad: neue Kopfleiste als Pille mit versteckten Tasten unter dem Pfeil, weicher Übergang zur Statusleiste, höhere untere Leiste, Animation beim Ein-/Ausblenden. Markierungs-Popups mit Farben und Unterstreichung, Stern bei Querverweisen, Lektionen mit Auswahlgriffen, Stift und Dunkelmodus, weniger Leerraum am Ende der Lektionen, Übersetzungsname auf großen Bildschirmen, „Mis hilos“ entfernt. Parallelen werden als Tabelle in Lektionen eingefügt; das Parallel-Symbol blendet sich aus, wenn kein Platz ist (unter Querverweisen)."
+  },
+  {
+   "v": "20261215zzzg",
+   "notes": {
+    "nl": "iPhone/iPad klein: nieuwe kop als pill met grote ‹ ›, pijltje met verborgen knoppen (stem, kaart, Strong, importeren, instellingen), versies en commentaar in de boekkiezer, vloeiende overgang naar de statusbalk, dikkere onderbalk met grotere iconen.",
+    "en": "iPhone: new pill-shaped header with large ‹ ›, a down arrow with hidden buttons (voice, map, Strong's, import, settings), versions and commentary inside the book picker, smooth fade into the status bar, thicker bottom bar with larger icons.",
+    "es": "iPhone: nueva cabecera en forma de píldora con ‹ › grandes, flecha con botones ocultos (voz, mapa, Strong, importar, ajustes), versiones y comentario en el selector de libros, transición suave con la barra de estado, barra inferior más gruesa con iconos más grandes.",
+    "de": "iPhone: neue Kopfleiste als Pille mit großen ‹ ›, Pfeil mit versteckten Tasten (Vorlesen, Karte, Strong, Import, Einstellungen), Versionen und Kommentar in der Buchauswahl, weicher Übergang zur Statusleiste, höhere untere Leiste mit größeren Symbolen."
+   }
+  },
+  {
+   "v": "20261215zzzc",
+   "notes": {
+    "nl": "Parallellen NT: keuzelijst om naar elke parallel te springen. Kaart: geen ruimtefoto's meer, foto's in- en uitzoomen, geen stadsknoppen bovenaan, gebieden en stammen passen zich aan de gekozen kaart aan; Rashi-nummers en * in het midden van het vers. Nieuw: Inzicht (Rashi-volgorde bij de Sinaï, tekstcorrecties met *), kaartinfo te verslepen, klikbare kolomkoppen in de parallellen, ∥-tekens in het midden van het vers, Rashi-scherm met A−/A+ en jouw lettertype, meldingen passen op de iPhone.",
+    "en": "NT parallels: dropdown to jump to any parallel. Map: no more space photos, zoomable photos, no city buttons at the top, regions and tribes follow the chosen map; Rashi numbers and * centred on the verse. New: Insight (Rashi order at Sinai, text corrections marked with *), draggable map info, clickable column headings in the parallels, ∥ marks centred on the verse, Rashi screen with A−/A+ and your reading font, notifications fit on iPhone.",
+    "es": "Paralelos NT: lista para saltar a cualquier paralelo. Mapa: sin fotos del espacio, fotos con zoom, sin botones de ciudades arriba, regiones y tribus se ajustan al mapa elegido; números de Rashi y * centrados en el versículo. Nuevo: Perspectiva (orden de Rashi en el Sinaí, correcciones de texto con *), información del mapa movible, encabezados de columna clicables en los paralelos, signos ∥ centrados en el versículo, pantalla de Rashi con A−/A+ y tu tipo de letra, avisos que caben en el iPhone.",
+    "de": "NT-Parallelen: Auswahlliste zum Springen zu jeder Parallele. Karte: keine Weltraumfotos mehr, Fotos zoombar, keine Städte-Schaltflächen oben, Gebiete und Stämme folgen der gewählten Karte; Raschi-Nummern und * mittig am Vers. Neu: Einblick (Raschi-Reihenfolge am Sinai, Textkorrekturen mit *), verschiebbare Karteninfo, anklickbare Spaltenüberschriften in den Parallelen, ∥-Zeichen mittig am Vers, Raschi-Ansicht mit A−/A+ und deiner Schrift, Meldungen passen auf das iPhone."
+   }
+  },
+  {
+   "v": "20261215",
+   "notes": {
+    "nl": "Kaart: geen ruimtefoto's meer, foto's in- en uitzoomen, geen stadsknoppen bovenaan, gebieden en stammen passen zich aan de gekozen kaart aan; Rashi-nummers en * in het midden van het vers. Nieuw: Inzicht (Rashi-volgorde bij de Sinaï, tekstcorrecties met *), kaartinfo te verslepen, klikbare kolomkoppen in de parallellen, ∥-tekens in het midden van het vers, Rashi-scherm met A−/A+ en jouw lettertype, meldingen passen op de iPhone.",
+    "en": "Map: no more space photos, zoomable photos, no city buttons at the top, regions and tribes follow the chosen map; Rashi numbers and * centred on the verse. New: Insight (Rashi order at Sinai, text corrections marked with *), draggable map info, clickable column headings in the parallels, ∥ marks centred on the verse, Rashi screen with A−/A+ and your reading font, notifications fit on iPhone.",
+    "es": "Mapa: sin fotos del espacio, fotos con zoom, sin botones de ciudades arriba, regiones y tribus se ajustan al mapa elegido; números de Rashi y * centrados en el versículo. Nuevo: Perspectiva (orden de Rashi en el Sinaí, correcciones de texto con *), información del mapa movible, encabezados de columna clicables en los paralelos, signos ∥ centrados en el versículo, pantalla de Rashi con A−/A+ y tu tipo de letra, avisos que caben en el iPhone.",
+    "de": "Karte: keine Weltraumfotos mehr, Fotos zoombar, keine Städte-Schaltflächen oben, Gebiete und Stämme folgen der gewählten Karte; Raschi-Nummern und * mittig am Vers. Neu: Einblick (Raschi-Reihenfolge am Sinai, Textkorrekturen mit *), verschiebbare Karteninfo, anklickbare Spaltenüberschriften in den Parallelen, ∥-Zeichen mittig am Vers, Raschi-Ansicht mit A−/A+ und deiner Schrift, Meldungen passen auf das iPhone."
+   }
+  },
+  {
+   "v": "20261215",
+   "notes": {
+    "nl": "Nieuw: Inzicht (Rashi-volgorde bij de Sinaï, tekstcorrecties met *), kaartinfo te verslepen, klikbare kolomkoppen in de parallellen, ∥-tekens in het midden van het vers, Rashi-scherm met A−/A+ en jouw lettertype, meldingen passen op de iPhone.",
+    "en": "New: Insight (Rashi order at Sinai, text corrections marked with *), draggable map info, clickable column headings in the parallels, ∥ marks centred on the verse, Rashi screen with A−/A+ and your reading font, notifications fit on iPhone.",
+    "es": "Nuevo: Perspectiva (orden de Rashi en el Sinaí, correcciones de texto con *), información del mapa movible, encabezados de columna clicables en los paralelos, signos ∥ centrados en el versículo, pantalla de Rashi con A−/A+ y tu tipo de letra, avisos que caben en el iPhone.",
+    "de": "Neu: Einblick (Raschi-Reihenfolge am Sinai, Textkorrekturen mit *), verschiebbare Karteninfo, anklickbare Spaltenüberschriften in den Parallelen, ∥-Zeichen mittig am Vers, Raschi-Ansicht mit A−/A+ und deiner Schrift, Meldungen passen auf das iPhone."
+   }
+  },
+  {
+   "v": "20261215",
+   "notes": {
+    "nl": "Parallellen: ✦/≈/∥-tekens bij de evangeliën, Verschillen, Vergelijking-tabel (draaibaar), samenvattingen, markeren in de kolommen; onthoudt je plek beter.",
+    "en": "Parallels: ✦/≈/∥ marks in the Gospels, Differences, Comparison table (rotatable), summaries, highlighting in columns; remembers your place better.",
+    "es": "Paralelos: signos ✦/≈/∥ en los evangelios, Diferencias, tabla de Comparación (girable), resúmenes, resaltado en columnas; recuerda mejor tu posición.",
+    "de": "Parallelen: Zeichen ✦/≈/∥ bei den Evangelien, Unterschiede, Vergleichstabelle (drehbar), Zusammenfassungen, Markieren in Spalten; merkt sich die Position besser."
+   }
+  },
+  {
+   "v": "20261212q",
+   "nl": "EGW-citaat Marcus 5:6 (DA 337.3) op de juiste plek"
+  },
+  {
+   "v": "20261212q",
+   "nl": "EGW-citaat Marcus 5:6 (DA 337.3) op de juiste plek"
+  },
+  {
+   "v": "20261210x01",
+   "notes": {
+    "nl": "Woorden linken is korter: selecteer, Link, selecteer, Link — de draad wordt automatisch gemaakt.",
+    "en": "Linking words is shorter: select, Link, select, Link — the thread is created automatically.",
+    "es": "Vincular palabras es más corto: selecciona, Vincular, selecciona, Vincular — el hilo se crea solo.",
+    "de": "Wörter verknüpfen ist kürzer: markieren, Link, markieren, Link — der Faden entsteht automatisch."
+   }
+  },
+  {
+   "v": "20261210x02",
+   "notes": {
+    "nl": "Nieuw icoon voor tekst toevoegen aan een studie of S.S. Les.",
+    "en": "New icon for adding text to a study or SS lesson.",
+    "es": "Nuevo icono para añadir texto a un estudio o lección.",
+    "de": "Neues Symbol zum Hinzufügen von Text zu Studie oder Lektion."
+   }
+  },
+  {
+   "v": "20261210x03",
+   "notes": {
+    "nl": "Vers-popup: de tabbalk (Verwijzingen / EGW / SDABC / AI) blijft altijd zichtbaar; AI-commentaar netter opgemaakt.",
+    "en": "Verse popup: the tab bar (Refs / EGW / SDABC / AI) always stays visible; AI commentary formatted better.",
+    "es": "Ventana del versículo: la barra de pestañas (Refs / EGW / SDABC / IA) siempre visible; comentario IA mejor formateado.",
+    "de": "Vers-Popup: Die Tab-Leiste (Verweise / EGW / SDABC / KI) bleibt sichtbar; KI-Kommentar besser formatiert."
+   }
+  },
+  {
+   "v": "20261210x04",
+   "notes": {
+    "nl": "Onderwerpen: kaarten in dezelfde stijl als de S.S. Lessen, met Bijbel / EGW tab.",
+    "en": "Topics: cards in the same style as the SS Lessons, with Bible / EGW tab.",
+    "es": "Temas: tarjetas con el mismo estilo que las lecciones, con pestaña Biblia / EGW.",
+    "de": "Themen: Karten im Stil der Lektionen, mit Bibel- / EGW-Reiter."
+   }
+  },
+  {
+   "v": "20261209c",
+   "notes": {
+    "nl": "Thema's: teksten en citaten als gewone tekst, mooiere layout",
+    "en": "Topics: verses and quotes as plain text, nicer layout",
+    "es": "Temas: versículos y citas como texto, mejor diseño",
+    "de": "Themen: Verse und Zitate als einfacher Text, schöneres Layout"
+   }
+  },
+  {
+   "v": "20261209c",
+   "notes": {
+    "nl": "Thema's: teksten en citaten als gewone tekst, mooiere layout",
+    "en": "Topics: verses and quotes as plain text, nicer layout",
+    "es": "Temas: versículos y citas como texto, mejor diseño",
+    "de": "Themen: Verse und Zitate als einfacher Text, schöneres Layout"
+   }
+  },
+  {
+   "v": "20261209a",
+   "nl": "• Op de Mac (muis): tekst selecteren in het splitscreen werkt nu weer",
+   "en": "• On Mac (mouse): selecting text in the split screen works again",
+   "es": "• En Mac (ratón): ya se puede seleccionar texto en la pantalla dividida",
+   "de": "• Am Mac (Maus): Text im Splitscreen lässt sich wieder markieren"
+  },
+  {
+   "v": "20261208a",
+   "nl": "• Zoeken in commentaren: tik op een resultaat opent nu de juiste kaart, met je zoekwoord gemarkeerd",
+   "en": "• Commentary search: tapping a result now opens the right card with your search word highlighted",
+   "es": "• Búsqueda en comentarios: al tocar un resultado se abre la tarjeta correcta con tu palabra resaltada",
+   "de": "• Suche in Kommentaren: Tippen auf ein Ergebnis öffnet jetzt die richtige Karte mit markiertem Suchwort"
+  },
+  {
+   "v": "20261206u",
+   "nl": "• Spaanse notities in \"Verborgen Rijkdommen\" vertaald; bijbelboeknamen in de studies nu in jouw taal\n• Kaartknop (pin) verschijnt nu altijd direct bij een hoofdstuk met plaatsen\n• Citaten uit Het Leven van Jezus zijn nu hele alinea's met juiste bronvermelding\n• Bijbelstudies lezen nu als doorlopende tekst; tik op een tekstverwijzing voor een popup met \"Ga naar vers\"\n• Oude Bijbelstudies (3) verwijderd; alleen de complete studies blijven over\n• Titels bij de commentaren in de kleine profeten (Sabbatschool-citaten)\n• Meer commentaar bij Johannes 1–10 in het Nederlands\n• Nieuw: Bijbelstudiehandboek (51 lessen) en Bijbelcursus \"Verborgen Rijkdommen\" (22 lessen) met presenter-modus\n• Meer dan 1000 nieuwe citaten uit Het Leven van Jezus bij de Evangeliën\n• Verbeterde EGW-teksten (minder typefouten)\n• 8 nieuwe kaartverhalen (o.a. geboorte van Jezus, David, Elia) • Presenter: grotere tekst en antwoorden aanklikbaar; rode letters (Jn 12:7) beter; Jn 12:13 hersteld. • Citaten uit De Wens der Eeuwen: eigen titel per citaat, hele alinea’s en paginanummers; korte citaten zonder bron verwijderd (NL).\n• Patriarchen en Profeten: aanvullende citaten bij de verhalen van Genesis t/m 2 Samuël, met titels en paginanummers\n• Profeten en Koningen: aanvullende citaten bij de verhalen van Salomo tot Maleachi, met titels en paginanummers\n• Van Jeruzalem tot Rome: aanvullende citaten bij Handelingen en de brieven, met titels en paginanummers\n• De Grote Strijd: aanvullende citaten bij bijbelteksten (o.a. oorsprong van het kwaad, Satan, Daniël en Openbaring 12–22), met titels en bronnen\n• Bijbelkaarten: 22 nieuwe verhaalkaarten (o.a. Ruth, de ark, Naäman, Ezra en Nehemia, Filippus, Petrus, de zeven gemeenten); route van de wijzen loopt nu van oost naar west",
+   "en": "• Spanish notes in \"Hidden Riches\" translated; Bible book names in the studies now in your language\n• The map pin now always appears right away on chapters with places\n• Desire of Ages quotes are now full paragraphs with exact citations\n• Bible studies now read as flowing text; tap a verse reference for a popup with \"Go to verse\"\n• Removed the 3 old Bible studies; only the complete studies remain\n• Proper titles for the Sabbath School quotes on the minor prophets\n• New: Bible Study Handbook (51 lessons) and Bible Course \"Hidden Riches\" (22 lessons) with Presenter mode\n• 1000+ new quotes from The Desire of Ages on the Gospels\n• Cleaner EGW texts\n• 8 new map stories (birth of Jesus, David, Elijah and more) • Presenter: larger text and clickable answers; red letters (Jn 12:7) improved; Jn 12:13 fixed. • Desire of Ages quotes: own title per quote, whole paragraphs and page numbers.\n• Patriarchs and Prophets: supplementary quotes for the stories from Genesis through 2 Samuel, with titles and page numbers\n• Prophets and Kings: supplementary quotes for the stories from Solomon to Malachi, with titles and page numbers\n• Acts of the Apostles: supplementary quotes for Acts and the epistles, with titles and page numbers\n• The Great Controversy: supplementary quotes at the Bible texts they cite (origin of evil, Satan, Daniel and Revelation 12-22), with titles and sources\n• Bible maps: 22 new story maps (Ruth, the ark, Naaman, Ezra and Nehemiah, Philip, Peter, the seven churches); the wise men now travel from east to west",
+   "es": "• Nuevo: Manual de Estudios Bíblicos (51 lecciones) y Curso Bíblico \"Riquezas Escondidas\" (22 lecciones) con modo presentador\n• Más de 1000 citas nuevas de El Deseado de Todas las Gentes en los Evangelios\n• Textos EGW mejorados\n• 8 nuevas historias en mapas (nacimiento de Jesús, David, Elías y más) • Presenter: larger text and clickable answers; red letters (Jn 12:7) improved; Jn 12:13 fixed. • Citas de El Deseado de Todas las Gentes: título propio, párrafos completos y número de página.\n• Historia de los patriarcas y profetas: citas complementarias para los relatos de Génesis a 2 Samuel, con títulos y páginas\n• Profetas y reyes: citas complementarias para los relatos de Salomón a Malaquías, con títulos y páginas\n• Los hechos de los apóstoles: citas complementarias para Hechos y las epístolas, con títulos y páginas\n• El conflicto de los siglos: citas complementarias junto a los textos bíblicos que citan (origen del mal, Satanás, Daniel y Apocalipsis 12-22), con títulos y fuentes\n• Mapas bíblicos: 22 nuevos mapas de relatos (Rut, el arca, Naamán, Esdras y Nehemías, Felipe, Pedro, las siete iglesias); los magos ahora viajan de oriente a occidente",
+   "de": "• Neu: Bibelstudienhandbuch (51 Lektionen) und Bibelkurs „Verborgene Reichtümer“ (22 Lektionen) mit Präsentationsmodus\n• Über 1000 neue Zitate aus „Das Leben Jesu“ zu den Evangelien\n• Bereinigte EGW-Texte\n• 8 neue Kartengeschichten (Geburt Jesu, David, Elia u. a.) • Presenter: larger text and clickable answers; red letters (Jn 12:7) improved; Jn 12:13 fixed. • Zitate aus Das Leben Jesu: eigener Titel pro Zitat.\n• Patriarchen und Propheten: ergänzende Zitate zu den Geschichten von 1. Mose bis 2. Samuel, mit Titeln und Seitenzahlen\n• Propheten und Könige: ergänzende Zitate zu den Geschichten von Salomo bis Maleachi, mit Titeln und Seitenzahlen\n• Das Wirken der Apostel: ergänzende Zitate zur Apostelgeschichte und den Briefen, mit Titeln und Seitenzahlen\n• Der große Kampf: ergänzende Zitate bei den zitierten Bibeltexten (Ursprung des Bösen, Satan, Daniel und Offenbarung 12-22), mit Titeln und Quellen\n• Bibelkarten: 22 neue Geschichtskarten (Rut, die Lade, Naaman, Esra und Nehemia, Philippus, Petrus, die sieben Gemeinden); die Weisen reisen jetzt von Osten nach Westen"
+  },
+  {
+   "v": "20261206v",
+   "nl": "• Schermvulling op iPhone/iPad stabieler (onder- en bovenrand)",
+   "en": "• More stable screen fit on iPhone/iPad (top and bottom edges)",
+   "es": "• Ajuste de pantalla más estable en iPhone/iPad (bordes superior e inferior)",
+   "de": "• Stabilere Bildschirmanpassung auf iPhone/iPad (oberer und unterer Rand)"
+  },
+  {
+   "v": "20261206x",
+   "nl": "• Updatemelding toont voortaan alleen wat nieuw is sinds jouw versie",
+   "en": "• Update notice now lists only what is new since your version",
+   "es": "• El aviso de actualización muestra solo las novedades desde tu versión",
+   "de": "• Update-Hinweis zeigt nur noch Neuerungen seit deiner Version"
+  },
+  {
+   "v": "20261206z",
+   "nl": "• Onderkant van het scherm vult nu tot de rand (iPhone)",
+   "en": "• Bottom of the screen now fills to the edge (iPhone)",
+   "es": "• La parte inferior de la pantalla llena hasta el borde (iPhone)",
+   "de": "• Unterer Bildschirmrand wird jetzt ausgefüllt (iPhone)"
+  },
+  {
+   "v": "20261206zc",
+   "nl": "• Scherm vult nu ook onderaan tot de rand (net als de andere apps)",
+   "en": "• Screen now fills to the bottom edge too (like the other apps)",
+   "es": "• La pantalla también llena hasta el borde inferior (como las otras apps)",
+   "de": "• Bildschirm füllt jetzt auch unten bis zum Rand (wie die anderen Apps)"
+  },
+  {
+   "v": "20261206zd",
+   "nl": "• Navigatiebalk iets lager op het scherm",
+   "en": "• Navigation bar slightly lower on the screen",
+   "es": "• Barra de navegación un poco más abajo",
+   "de": "• Navigationsleiste etwas weiter unten"
+  },
+  {
+   "v": "20261207a",
+   "nl": "• Bijbelkaarten: 15 nieuwe verhaalkaarten (o.a. Gideon, Simson, Debora, Elisa, Jozua bij Gibeon, Jezus en de Samaritaanse vrouw, Emmaüs, Antiochië)",
+   "en": "• Bible maps: 15 new story maps (e.g. Gideon, Samson, Deborah, Elisha, Joshua at Gibeon, Jesus and the Samaritan woman, Emmaus, Antioch)",
+   "es": "• Mapas bíblicos: 15 nuevos mapas de relatos (Gedeón, Sansón, Débora, Eliseo, Josué en Gabaón, Jesús y la samaritana, Emaús, Antioquía)",
+   "de": "• Bibelkarten: 15 neue Geschichtenkarten (u. a. Gideon, Simson, Debora, Elisa, Josua bei Gibeon, Jesus und die Samariterin, Emmaus, Antiochia)"
+  },
+  {
+   "v": "20261210y",
+   "notes": {
+    "nl": "Update-melding toont nu alle wijzigingen sinds jouw laatste update.",
+    "en": "The update notice now lists all changes since your last update.",
+    "es": "El aviso de actualización muestra ahora todos los cambios desde tu última actualización.",
+    "de": "Die Update-Meldung zeigt jetzt alle Änderungen seit deinem letzten Update."
+   }
+  },
+  {
+   "v": "20261211a",
+   "notes": {
+    "nl": "Titels van EGW-citaten hebben nu dezelfde groene kop als de SSL.",
+    "en": "EGW quote titles now use the same green heading style as the SSL.",
+    "es": "Los títulos de las citas de EGW usan el mismo encabezado verde que la ELS.",
+    "de": "Titel von EGW-Zitaten haben jetzt dieselbe grüne Überschrift wie die SSL."
+   }
+  },
+  {
+   "v": "20261211b",
+   "notes": {
+    "nl": "Commentaar in de splitscreen (EGW, SDA, AI, notities) als doorlopende tekst; opties in de header; witte hoofdpagina bij splitscreen; instellingen overzichtelijker.",
+    "en": "Commentary in the split screen (EGW, SDA, AI, notes) as continuous text; options in the header; white main page in split screen; tidier settings.",
+    "es": "Comentarios en la pantalla dividida (EGW, SDA, IA, notas) como texto continuo; opciones en el encabezado; página principal blanca en pantalla dividida; ajustes más ordenados.",
+    "de": "Kommentare im Split-Screen (EGW, SDA, KI, Notizen) als Fließtext; Optionen in der Kopfzeile; weiße Hauptseite im Split-Screen; übersichtlichere Einstellungen."
+   }
+  },
+  {
+   "v": "20261211c",
+   "notes": {
+    "nl": "Nieuw: SDA-commentaar op Johannes (Engels) met inleiding (Nederlands/Engels).",
+    "en": "New: SDA Bible Commentary on John with introduction.",
+    "es": "Nuevo: Comentario Bíblico ASD de Juan con introducción.",
+    "de": "Neu: Adventistischer Bibelkommentar zu Johannes mit Einleitung (Englisch)."
+   }
+  },
+  {
+   "v": "20261211d",
+   "notes": {
+    "nl": "Commentaar-tabs: alle namen wit, gekozen tab met donkerblauwe achtergrond.",
+    "en": "Commentary tabs: all names white, selected tab on a darker blue background.",
+    "es": "Pestañas de comentarios: todos los nombres en blanco, la seleccionada sobre fondo azul más oscuro.",
+    "de": "Kommentar-Tabs: alle Namen weiß, die gewählte auf dunklerem Blau."
+   }
+  },
+  {
+   "v": "20261211e",
+   "notes": {
+    "nl": "Nieuw: SDA-commentaar op Matteüs (Engels), intro in het Nederlands, extra onderwerpen onder Achtergrond.",
+    "en": "New: SDA Bible Commentary on Matthew, introduction, and extra topics under Background.",
+    "es": "Nuevo: Comentario Bíblico ASD de Mateo, introducción y temas extra en Antecedentes.",
+    "de": "Neu: Adventistischer Bibelkommentar zu Matthäus, Einleitung und Zusatzthemen unter Hintergrund."
+   }
+  },
+  {
+   "v": "20261211f",
+   "notes": {
+    "nl": "Commentaar-tabbalk: felle turquoise, gekozen tab oranje, dunne donkergrijze lijn.",
+    "en": "Commentary tab bar: vivid teal, selected tab orange, thin dark-grey line.",
+    "es": "Barra de pestañas: turquesa vivo, pestaña seleccionada naranja, línea gris oscura fina.",
+    "de": "Kommentar-Tableiste: kräftiges Türkis, gewählter Tab orange, dünne dunkelgraue Linie."
+   }
+  },
+  {
+   "v": "20261211g",
+   "notes": {
+    "nl": "Achtergrond bij Matteüs toont alleen de eigen onderwerpen (geen heiligdom-kaarten).",
+    "en": "Background for Matthew shows only its own topics (no sanctuary cards).",
+    "es": "Antecedentes de Mateo muestra solo sus propios temas.",
+    "de": "Hintergrund bei Matthäus zeigt nur die eigenen Themen."
+   }
+  },
+  {
+   "v": "20261211h",
+   "notes": {
+    "nl": "Achtergrond: eigen onderwerpen van het boek komen bovenaan, heiligdom-kaarten blijven.",
+    "en": "Background: the book’s own topics appear first, sanctuary cards stay.",
+    "es": "Antecedentes: los temas del libro van primero; las tarjetas del santuario se mantienen.",
+    "de": "Hintergrund: die Themen des Buches zuerst, Heiligtumskarten bleiben."
+   }
+  },
+  {
+   "v": "20261211i",
+   "notes": {
+    "nl": "Nieuw: SDA-commentaar op Markus (Engels), intro in het Nederlands, extra onderwerpen onder Achtergrond.",
+    "en": "New: SDA Bible Commentary on Markus, introduction, and extra topics under Background.",
+    "es": "Nuevo: Comentario Bíblico ASD de Markus, introducción y temas extra en Antecedentes.",
+    "de": "Neu: Adventistischer Bibelkommentar zu Markus, Einleitung und Zusatzthemen unter Hintergrund."
+   }
+  },
+  {
+   "v": "20261211j",
+   "notes": {
+    "nl": "Nieuw: SDA-commentaar op Lukas (Engels), intro in het Nederlands, extra onderwerpen onder Achtergrond.",
+    "en": "New: SDA Bible Commentary on Lukas, introduction, and extra topics under Background.",
+    "es": "Nuevo: Comentario Bíblico ASD de Lukas, introducción y temas extra en Antecedentes.",
+    "de": "Neu: Adventistischer Bibelkommentar zu Lukas, Einleitung und Zusatzthemen unter Hintergrund."
+   }
+  },
+  {
+   "v": "20261211k",
+   "notes": {
+    "nl": "Splitscreen onthoudt de inhoud (vertaling of commentaar en gekozen tab), niet of hij open is.",
+    "en": "Split screen remembers its content (translation or commentary and tab), not whether it is open.",
+    "es": "La pantalla dividida recuerda su contenido (traducción o comentario y pestaña).",
+    "de": "Der geteilte Bildschirm merkt sich den Inhalt (Übersetzung oder Kommentar und Tab)."
+   }
+  },
+  {
+   "v": "20261211l",
+   "notes": {
+    "nl": "Achtergrond: 6 artikelen (tussentestamentaire periode, Romeinse geschiedenis, vroege kerk, evangelieharmonie, middeleeuwse kerk, Patmos) per thema met \"Toon meer\", bij alle NT-boeken.",
+    "en": "Background: 6 articles (between the Testaments, Roman history, early church, gospel harmony, medieval church, Patmos) by theme with \"Show more\", for all NT books.",
+    "es": "Antecedentes: 6 artículos por temas con \"Mostrar más\" en todos los libros del NT.",
+    "de": "Hintergrund: 6 Artikel nach Themen mit \"Mehr anzeigen\" bei allen NT-Büchern."
+   }
+  },
+  {
+   "v": "20261211m",
+   "notes": {
+    "nl": "Gekozen commentaar-tab: donkerblauw.",
+    "en": "Selected commentary tab: dark blue.",
+    "es": "Pestaña de comentario seleccionada: azul oscuro.",
+    "de": "Gewählter Kommentar-Tab: dunkelblau."
+   }
+  },
+  {
+   "v": "20261211n",
+   "notes": {
+    "nl": "Nieuw: SDA-commentaar (Engels) en intro voor Handelingen t/m Openbaring (behalve 2 Tessalonicenzen), extra onderwerpen onder Achtergrond.",
+    "en": "New: SDA Bible Commentary and introductions for Acts through Revelation (except 2 Thessalonians), extra topics under Background.",
+    "es": "Nuevo: Comentario Bíblico ASD e introducciones de Hechos a Apocalipsis (excepto 2 Tesalonicenses), temas extra en Antecedentes.",
+    "de": "Neu: Adventistischer Bibelkommentar und Einleitungen von Apostelgeschichte bis Offenbarung (außer 2. Thessalonicher), Zusatzthemen unter Hintergrund."
+   }
+  },
+  {
+   "v": "20261211o",
+   "notes": {
+    "nl": "Nieuw: SDA-commentaar (Engels) en intro (Engels) voor Psalmen, Jesaja, Jeremia, Klaagliederen en Ezechiël.",
+    "en": "New: SDA Bible Commentary and introductions for Psalms, Isaiah, Jeremiah, Lamentations and Ezekiel.",
+    "es": "Nuevo: Comentario Bíblico ASD e introducciones de Salmos, Isaías, Jeremías, Lamentaciones y Ezequiel.",
+    "de": "Neu: Adventistischer Bibelkommentar und Einleitungen zu Psalmen, Jesaja, Jeremia, Klagelieder und Hesekiel."
+   }
+  },
+  {
+   "v": "20261211p",
+   "notes": {
+    "nl": "Nieuw: Hooglied met SDA-commentaar en intro; Nederlandse intro voor Psalmen, Hooglied, Jesaja, Jeremia, Klaagliederen en Ezechiël.",
+    "en": "New: Song of Solomon commentary and intro; Dutch introductions for Psalms, Song of Solomon, Isaiah, Jeremiah, Lamentations, Ezekiel.",
+    "es": "Nuevo: Cantares con comentario e introducción; introducciones en neerlandés.",
+    "de": "Neu: Hohelied mit Kommentar und Einleitung."
+   }
+  },
+  {
+   "v": "20261211q",
+   "notes": {
+    "nl": "Dunnere EGW/SDA/AI-balk in gesplitst scherm; commentaarvenster verder omhoog te slepen.",
+    "en": "Thinner EGW/SDA/AI bar in split screen; split pane can be dragged higher.",
+    "es": "Barra EGW/SDA/AI más delgada; panel dividido se puede arrastrar más arriba.",
+    "de": "Schmalere EGW/SDA/KI-Leiste; Split-Fenster höher ziehbar."
+   }
+  },
+  {
+   "v": "20261211r",
+   "notes": {
+    "nl": "\"Mijn notities\" heet nu \"Notities\".",
+    "en": "\"My notes\" renamed \"Notes\".",
+    "es": "\"Mis notas\" ahora \"Notas\".",
+    "de": "\"Meine Notizen\" heißt jetzt \"Notizen\"."
+   }
+  },
+  {
+   "v": "20261211s",
+   "notes": {
+    "nl": "Correctie: commentaar en intro van Psalmen, Hooglied, Jesaja, Jeremia, Klaagliederen en Ezechiël stonden op de verkeerde plek; nu goed. Nieuw Psalmen-overzicht.",
+    "en": "Fix: Psalms, Isaiah, Jeremiah, Lamentations, Ezekiel data now under the correct books; new Psalms outline.",
+    "es": "Corrección de libros (Salmos, Isaías, Jeremías, Lamentaciones, Ezequiel); nuevo esquema de Salmos.",
+    "de": "Korrektur der Buchzuordnung; neue Psalmen-Übersicht."
+   }
+  },
+  {
+   "v": "20261211t",
+   "notes": {
+    "nl": "iPad: kop en navigatiebalk blijven zichtbaar bij Sabbatschool in splitscreen.",
+    "en": "iPad: header and nav bar stay visible with Sabbath School in split view.",
+    "es": "iPad: encabezado y barra siempre visibles con Escuela Sabática en pantalla dividida.",
+    "de": "iPad: Kopf- und Navigationsleiste bleiben sichtbar."
+   }
+  },
+  {
+   "v": "20261211u",
+   "notes": {
+    "nl": "Nieuw in Instellingen: Studie/Sabbatschool links op iPad, en handpalm-bescherming bij Apple Pencil.",
+    "en": "New in Settings: Study/Sabbath School on the left on iPad, and Apple Pencil palm rejection.",
+    "es": "Nuevo en Ajustes: Estudio/Escuela Sabática a la izquierda en iPad y rechazo de palma con Apple Pencil.",
+    "de": "Neu in Einstellungen: Studium/Sabbatschule links auf dem iPad und Handballenschutz mit Apple Pencil."
+   }
+  },
+  {
+   "v": "20261211v",
+   "notes": {
+    "nl": "Kaartknop (speld) in de koptekst, altijd beschikbaar; Gadarenen/Gerasenen worden nu herkend.",
+    "en": "Map pin button in the header, always available; Gadarenes/Gerasenes now detected.",
+    "es": "Botón de mapa en el encabezado, siempre disponible; se detectan gadarenos/gerasenos.",
+    "de": "Karten-Button in der Kopfzeile; Gadarener/Gerasener werden erkannt."
+   }
+  },
+  {
+   "v": "20261211w",
+   "notes": {
+    "nl": "Sans-serif blijft nu actief, ook na een update (wordt opnieuw toegepast als er later stijlen laden).",
+    "en": "Sans-serif now stays applied after updates (re-applied when late styles load).",
+    "es": "La fuente sans-serif se mantiene tras actualizar.",
+    "de": "Sans-serif bleibt nach Updates aktiv."
+   }
+  },
+  {
+   "v": "20261211x",
+   "notes": {
+    "nl": "Kaarten openen alleen over het hoofdscherm bij splitscreen (iPad); met studie/Sabbatschool over de Bijbelkant; iPhone volledig scherm.",
+    "en": "Maps open only over the main pane in split view (iPad); over the Bible side with study/Sabbath School; full screen on iPhone.",
+    "es": "Los mapas se abren solo sobre el panel principal en pantalla dividida (iPad).",
+    "de": "Karten öffnen nur über dem Hauptbereich (iPad)."
+   }
+  },
+  {
+   "v": "20261211y",
+   "notes": {
+    "nl": "Gesplitst scherm: de EGW/SDA/AI/Notities-balk is weg; kies de bron in het pil-menu (dunne scheidingslijn zoals vroeger).",
+    "en": "Split screen: EGW/SDA/AI/Notes bar removed; pick the source in the pill menu (thin divider again).",
+    "es": "Pantalla dividida: se quita la barra EGW/SDA/AI/Notas; elige en el menú.",
+    "de": "Split: Leiste entfernt, Quelle im Menü wählen."
+   }
+  }
+ ]
+}
