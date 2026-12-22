@@ -289,7 +289,7 @@ body{padding-left:env(safe-area-inset-left,0px);padding-right:env(safe-area-inse
 .vrow.hl-g{background:rgba(145,250,135,.42)}
 .vrow.hl-b{background:rgba(130,200,255,.42)}
 .vrow.hl-p{background:rgba(250,150,235,.42)}
-body.dark mark.hlm[style*="250,250,105"],body.dark span[style*="250,250,105"]{background:rgba(250,250,105,.26)!important}body.dark mark.hlm[style*="145,250,135"],body.dark span[style*="145,250,135"]{background:rgba(145,250,135,.24)!important}body.dark mark.hlm[style*="130,200,255"],body.dark span[style*="130,200,255"]{background:rgba(130,200,255,.24)!important}body.dark mark.hlm[style*="250,150,235"],body.dark span[style*="250,150,235"]{background:rgba(250,150,235,.24)!important}body.dark mark.hlm[style*="255,140,150"],body.dark span[style*="255,140,150"]{background:rgba(255,140,150,.24)!important}
+body.dark mark[style*="250,250,105"],body.dark mark[style*="250, 250, 105"],body.dark span[style*="250, 250, 105"]{background:rgba(250,250,105,0.26)!important}body.dark mark[style*="145,250,135"],body.dark mark[style*="145, 250, 135"],body.dark span[style*="145, 250, 135"]{background:rgba(145,250,135,0.24)!important}body.dark mark[style*="130,200,255"],body.dark mark[style*="130, 200, 255"],body.dark span[style*="130, 200, 255"]{background:rgba(130,200,255,0.24)!important}body.dark mark[style*="250,150,235"],body.dark mark[style*="250, 150, 235"],body.dark span[style*="250, 150, 235"]{background:rgba(250,150,235,0.24)!important}body.dark mark[style*="255,140,150"],body.dark mark[style*="255, 140, 150"],body.dark span[style*="255, 140, 150"]{background:rgba(255,140,150,0.24)!important}/*DKHL*/body.dark mark.hlm[style*="250,250,105"],body.dark span[style*="250,250,105"]{background:rgba(250,250,105,.26)!important}body.dark mark.hlm[style*="145,250,135"],body.dark span[style*="145,250,135"]{background:rgba(145,250,135,.24)!important}body.dark mark.hlm[style*="130,200,255"],body.dark span[style*="130,200,255"]{background:rgba(130,200,255,.24)!important}body.dark mark.hlm[style*="250,150,235"],body.dark span[style*="250,150,235"]{background:rgba(250,150,235,.24)!important}body.dark mark.hlm[style*="255,140,150"],body.dark span[style*="255,140,150"]{background:rgba(255,140,150,.24)!important}
 .vrow.sel-y .vnum{color:rgba(200,150,0,.9)!important;font-weight:900}
 .vrow.sel-g .vnum{color:rgba(34,163,154,.9)!important;font-weight:900}
 .vrow.sel-b .vnum{color:rgba(30,120,220,.9)!important;font-weight:900}
@@ -1349,11 +1349,11 @@ function _bootSplashDone(){var w=Math.max(0,1100-(Date.now()-window._bootT0));se
  </button>
  <div class="hl-color-sep"></div>
  <div id="hlSwatchesHL" style="display:flex;gap:7px">
- <button class="hl-swatch" id="hlSw-y" data-c="y" onclick="setHlColor('y')" style="background:#ffd500"></button>
- <button class="hl-swatch" id="hlSw-g" data-c="g" onclick="setHlColor('g')" style="background:#22a39a"></button>
- <button class="hl-swatch" id="hlSw-b" data-c="b" onclick="setHlColor('b')" style="background:#1e82dc"></button>
- <button class="hl-swatch" id="hlSw-p" data-c="p" onclick="setHlColor('p')" style="background:#c832a0"></button>
- <button class="hl-swatch" id="hlSw-r" data-c="r" onclick="setHlColor('r')" style="background:#e0303c"></button>
+ <button class="hl-swatch" id="hlSw-y" data-c="y" onclick="setHlColor('y')" style="background:#f5f47f"></button>
+ <button class="hl-swatch" id="hlSw-g" data-c="g" onclick="setHlColor('g')" style="background:#a6f09d"></button>
+ <button class="hl-swatch" id="hlSw-b" data-c="b" onclick="setHlColor('b')" style="background:#9fd3fb"></button>
+ <button class="hl-swatch" id="hlSw-p" data-c="p" onclick="setHlColor('p')" style="background:#f4b0ea"></button>
+ <button class="hl-swatch" id="hlSw-r" data-c="r" onclick="setHlColor('r')" style="background:#f8a8b0"></button>
  </div>
  <div id="hlSwatchesUL" style="display:none;gap:7px">
  <button class="hl-swatch ul-swatch" id="ulSw-y" data-c="y" onclick="setHlColor('y')" style="color:#ffd500"></button>
@@ -1929,11 +1929,11 @@ function _bootSplashDone(){var w=Math.max(0,1100-(Date.now()-window._bootT0));se
  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
  </button>
  <div class="vam-pill-sep"></div>
- <button class="vam-pill" onclick="vamHL('y')" title="Yellow"><div class="vam-pill-hl" style="background:#ffd900"></div></button>
- <button class="vam-pill" onclick="vamHL('g')" title="Green"><div class="vam-pill-hl" style="background:#22a39a"></div></button>
- <button class="vam-pill" onclick="vamHL('b')" title="Blue"><div class="vam-pill-hl" style="background:#1e82dc"></div></button>
- <button class="vam-pill" onclick="vamHL('p')" title="Pink"><div class="vam-pill-hl" style="background:#d040a0"></div></button>
- <button class="vam-pill" onclick="vamHL('r')" title="Red"><div class="vam-pill-hl" style="background:#e0303c"></div></button>
+ <button class="vam-pill" onclick="vamHL('y')" title="Yellow"><div class="vam-pill-hl" style="background:#f5f47f"></div></button>
+ <button class="vam-pill" onclick="vamHL('g')" title="Green"><div class="vam-pill-hl" style="background:#a6f09d"></div></button>
+ <button class="vam-pill" onclick="vamHL('b')" title="Blue"><div class="vam-pill-hl" style="background:#9fd3fb"></div></button>
+ <button class="vam-pill" onclick="vamHL('p')" title="Pink"><div class="vam-pill-hl" style="background:#f4b0ea"></div></button>
+ <button class="vam-pill" onclick="vamHL('r')" title="Red"><div class="vam-pill-hl" style="background:#f8a8b0"></div></button>
  <button class="vam-pill" onclick="vamClearMark()" title="Clear">
  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#aaa" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
  </button>
@@ -23558,7 +23558,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261215zzzts';
+var BUILD='20261215zzztu';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
