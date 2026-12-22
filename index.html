@@ -23531,7 +23531,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261215zzztl';
+var BUILD='20261215zzztm';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
@@ -24979,7 +24979,7 @@ function run(){
  put(disp,['sdLangLbl','darkToggleBtn','thSec']);
  put(rd,['textSec','fontRow','headToggleBtn','wjToggleBtn']);
  put(st,['st2LeftTgBtn','palmTgBtn','pullRow']);
- put(hp,['rbManualSec','sdUpdateLbl']);
+ put(hp,['rbManualSec']);try{var us=sec('sdUpdateLbl');if(us){['sdUpdateLbl','sdUpdateDesc'].forEach(function(i){var e=document.getElementById(i);if(e)e.style.display='none'});us.style.cssText='border-top:0;padding-top:4px;padding-bottom:4px';if(us.parentNode!==d||us.previousSibling!==hp)d.insertBefore(us,hp.nextSibling)}}catch(e){}
  var cr=document.getElementById('sd-credits-sec');if(cr&&cr.parentNode===d)d.appendChild(cr);
  ['disp','read','study','help'].forEach(function(k){var e=document.getElementById('sdgt-'+k);var t=T[k][lg()]||T[k].en;if(e&&e.textContent!==t)e.textContent=t});
  var h=document.getElementById('sdHeadLbl');if(h&&lg()!=='en'&&HD[lg()]&&/^Section headings$/i.test(h.textContent.trim()))h.textContent=HD[lg()];

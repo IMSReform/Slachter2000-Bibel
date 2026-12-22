@@ -1,5 +1,5 @@
 {
- "v": "20261215zzztl",
+ "v": "20261215zzztm",
  "notes": {
   "nl": [
    "EGW-tab: geen tekst \"API binnenkort\" meer wanneer er geen citaat is. Kleurmenu zwart en kleiner; keuzeknoppen (boek/hoofdstuk) in dezelfde stijl. Instellingen overzichtelijk in categorieën: Uiterlijk, Lezen, Studie & iPad, AI, Drive, Hulp & update. Nieuw: Back-up opslaan/terugzetten (Instellingen → Hulp & update) voor notities en markeringen. Tekst selecteren: de selectie springt nu naar hele woorden (daarna vrij aan te passen met de handvatten). Selecteren met de muis: het markeermenu verschijnt pas als je loslaat en verdwijnt zolang je de selectie nog aanpast.",
@@ -9,7 +9,8 @@
    "Zoekbalk zichtbaar onder de kopbalk op telefoon.",
    "Geen lege ruimte meer bovenaan als de header verdwijnt; A-/A+ uit het V-menu (zoom met twee vingers blijft).",
    "Zoom met twee vingers ook voor commentaren.",
-   "SSL/EGW: streep omhoog = volledig scherm; X → terug naar splitscreen; tweede X sluit."
+   "SSL/EGW: streep omhoog = volledig scherm; X → terug naar splitscreen; tweede X sluit.",
+   "Update-knop staat nu los in Instellingen (onder Hulp & update), alleen de knop zonder uitleg. Navigatiebalk niet meer donker/geblokkeerd met EGW open op de computer. EGW-achtergrond lichter."
   ],
   "en": [
    "EGW tab: no more \"API coming soon\" text when there is no quote. Colour menu black and smaller; picker buttons in the same style. Settings reorganised into categories: Appearance, Reading, Study & iPad, AI, Drive, Help & update. New: Save/restore backup (Settings → Help & update) for notes and highlights. Text selection now snaps to whole words (handles stay free). Mouse selection: the highlight menu appears only after you release and hides while you adjust.",
@@ -19,7 +20,8 @@
    "Search bar now visible below the header on phones.",
    "No empty gap at the top when the header hides; A-/A+ removed from the V menu (pinch zoom stays).",
    "Pinch zoom also for commentaries.",
-   "SSL/EGW: drag bar up = full screen; X returns to split; second X closes."
+   "SSL/EGW: drag bar up = full screen; X returns to split; second X closes.",
+   "Update button now stands alone in Settings (below Help & update), button only. Nav bar no longer dimmed/blocked with EGW open on desktop. Lighter EGW background."
   ],
   "es": [
    "Pestaña EGW: ya no aparece \"API próximamente\" cuando no hay cita. Menú de colores negro y más pequeño; botones de selección con el mismo estilo. Ajustes ordenados en categorías. Nuevo: copia de seguridad (Ajustes → Ayuda y actualización). La selección se ajusta a palabras completas (los tiradores siguen libres). Selección con ratón: el menú aparece al soltar.",
@@ -29,7 +31,8 @@
    "La barra de búsqueda ahora se ve bajo el encabezado en el móvil.",
    "Sin espacio vacío arriba al ocultar el encabezado; A-/A+ quitado del menú V (el zoom con dos dedos sigue).",
    "Zoom con dos dedos también en comentarios.",
-   "SSL/EGW: barra arriba = pantalla completa; X vuelve al split; segundo X cierra."
+   "SSL/EGW: barra arriba = pantalla completa; X vuelve al split; segundo X cierra.",
+   "El botón de actualizar está ahora suelto en Ajustes (bajo Ayuda y actualización), solo el botón. La barra de navegación ya no se oscurece/bloquea con EGW abierto en el ordenador. Fondo EGW más claro."
   ],
   "de": [
    "EGW-Tab: kein Hinweis \"API folgt\" mehr, wenn es kein Zitat gibt. Farbmenü schwarz und kleiner; Auswahl-Schaltflächen im gleichen Stil. Einstellungen in Kategorien geordnet. Neu: Sicherung speichern/wiederherstellen. Textauswahl rastet auf ganze Wörter ein. Mausauswahl: Menü erscheint erst nach dem Loslassen.",
@@ -39,7 +42,8 @@
    "Suchleiste jetzt unter der Kopfzeile sichtbar.",
    "Keine Leerfläche oben beim Ausblenden der Kopfzeile; A-/A+ aus dem V-Menü entfernt.",
    "Zwei-Finger-Zoom auch für Kommentare.",
-   "SSL: Balken nach oben = Vollbild; X zurück zum Split; zweites X schließt."
+   "SSL: Balken nach oben = Vollbild; X zurück zum Split; zweites X schließt.",
+   "Update-Schaltfläche steht jetzt einzeln in den Einstellungen (unter Hilfe & Update), nur der Button."
   ]
  },
  "log": [
