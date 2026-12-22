@@ -23531,7 +23531,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261215zzztk';
+var BUILD='20261215zzztl';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
@@ -23547,7 +23547,7 @@ function show(j){
  var notes=(j.notes&&(j.notes[lang()]||j.notes.en))||'';
  try{var L=lang(),ls=[],seen={};(j.log||[]).concat([{v:j.v,notes:j.notes}]).sort(function(a,b){return String(b.v)<String(a.v)?-1:1;}).forEach(function(e){if(String(e.v)>BUILD&&!seen[e.v]){seen[e.v]=1;var nn=e.notes||e;var t=nn[L]||nn.en||'';if(t)ls.push('\u2022 '+t);}});if(ls.length)notes=ls.join('\n');}catch(er){}
  var d=document.createElement('div');d.id='updbanner';
- d.style.cssText='position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:2147483200;background:#0c3d52;color:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 8px 28px rgba(0,0,0,.28);font:14px/1.4 Roboto,system-ui,sans-serif;max-width:520px;margin:0 auto';
+ d.style.cssText='position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:2147483647;background:#0c3d52;color:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 8px 28px rgba(0,0,0,.28);font:14px/1.4 Roboto,system-ui,sans-serif;max-width:520px;margin:0 auto';
  var h=document.createElement('div');h.style.cssText='display:flex;align-items:center;gap:8px';
  var t=document.createElement('div');t.style.cssText='flex:1;font-weight:700';t.textContent='✨ '+g(TX.t);
  var x=document.createElement('button');x.textContent='✕';x.style.cssText='border:none;background:rgba(255,255,255,.14);color:#fff;border-radius:50%;width:28px;height:28px;cursor:pointer';
@@ -23564,7 +23564,7 @@ function show(j){
   }catch(e){done();}
   setTimeout(done,4000);
  };
- d.appendChild(b);document.body.appendChild(d);
+ d.appendChild(b);document.documentElement.appendChild(d);
 }
 function check(){
  if(!navigator.onLine)return;
