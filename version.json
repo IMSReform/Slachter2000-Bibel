@@ -1,5 +1,5 @@
 {
- "v": "20261215zzztv",
+ "v": "20261215zzztx",
  "notes": {
   "nl": [
    "EGW-tab: geen tekst \"API binnenkort\" meer wanneer er geen citaat is. Kleurmenu zwart en kleiner; keuzeknoppen (boek/hoofdstuk) in dezelfde stijl. Instellingen overzichtelijk in categorieën: Uiterlijk, Lezen, Studie & iPad, AI, Drive, Hulp & update. Nieuw: Back-up opslaan/terugzetten (Instellingen → Hulp & update) voor notities en markeringen. Tekst selecteren: de selectie springt nu naar hele woorden (daarna vrij aan te passen met de handvatten). Selecteren met de muis: het markeermenu verschijnt pas als je loslaat en verdwijnt zolang je de selectie nog aanpast.",
@@ -17,7 +17,9 @@
    "Google Drive: de app probeert nu zelf weer stil in te loggen (zoals de urenregistratie) als je eerder verbonden was.",
    "Markeerkleuren overal lichter (ook EGW-boeken en commentaar).",
    "Markeerkleuren als echte, lichte markeerstift (pastelgeel, -groen, -blauw, -roze, -rood).",
-   "Selectie-correctie houdt leestekens aan het eind/begin (zoals ?) nu mee."
+   "Selectie-correctie houdt leestekens aan het eind/begin (zoals ?) nu mee.",
+   "Onderstrepen: een dikkere, organische lijn (zoals met de hand getekend) in de hele app.",
+   "Geel markeren iets feller."
   ],
   "en": [
    "EGW tab: no more \"API coming soon\" text when there is no quote. Colour menu black and smaller; picker buttons in the same style. Settings reorganised into categories: Appearance, Reading, Study & iPad, AI, Drive, Help & update. New: Save/restore backup (Settings → Help & update) for notes and highlights. Text selection now snaps to whole words (handles stay free). Mouse selection: the highlight menu appears only after you release and hides while you adjust.",
@@ -35,7 +37,9 @@
    "Google Drive: the app now tries to reconnect silently (like the hours app) if you were connected before.",
    "Highlight colours lighter everywhere (also EGW books and commentary).",
    "Highlight colours like a real light highlighter (pastel yellow, green, blue, pink, red).",
-   "Selection snapping now keeps punctuation at the start/end (such as ?)."
+   "Selection snapping now keeps punctuation at the start/end (such as ?).",
+   "Underline: a thicker, more organic hand-drawn style line throughout the app.",
+   "Yellow highlight slightly more vivid."
   ],
   "es": [
    "Pestaña EGW: ya no aparece \"API próximamente\" cuando no hay cita. Menú de colores negro y más pequeño; botones de selección con el mismo estilo. Ajustes ordenados en categorías. Nuevo: copia de seguridad (Ajustes → Ayuda y actualización). La selección se ajusta a palabras completas (los tiradores siguen libres). Selección con ratón: el menú aparece al soltar.",
@@ -53,7 +57,9 @@
    "Google Drive: la app intenta reconectarse en silencio si antes estabas conectado.",
    "Colores de resaltado más claros en todas partes (también libros y comentario EGW).",
    "Colores de resaltado como un marcador claro real (amarillo, verde, azul, rosa, rojo pastel).",
-   "El ajuste de selección ahora conserva los signos de puntuación (como ?)."
+   "El ajuste de selección ahora conserva los signos de puntuación (como ?).",
+   "Subrayado: línea más gruesa y orgánica, como dibujada a mano, en toda la app.",
+   "Resaltado amarillo algo más vivo."
   ],
   "de": [
    "EGW-Tab: kein Hinweis \"API folgt\" mehr, wenn es kein Zitat gibt. Farbmenü schwarz und kleiner; Auswahl-Schaltflächen im gleichen Stil. Einstellungen in Kategorien geordnet. Neu: Sicherung speichern/wiederherstellen. Textauswahl rastet auf ganze Wörter ein. Mausauswahl: Menü erscheint erst nach dem Loslassen.",
@@ -71,7 +77,9 @@
    "Google Drive: stilles Wiederverbinden.",
    "Hellere Markierfarben.",
    "Hellere Markierfarben wie echter Textmarker.",
-   "Auswahlkorrektur behält Satzzeichen."
+   "Auswahlkorrektur behält Satzzeichen.",
+   "Unterstreichen: dickere, organische Linie.",
+   "Gelb etwas kräftiger."
   ]
  },
  "log": [
