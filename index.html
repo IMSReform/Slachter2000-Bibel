@@ -20022,7 +20022,7 @@ if(typeof rp==='function'){
  window.renderPickerBooks=renderPickerBooks=function(){
   var r=rp.apply(this,arguments);
   try{
-   if(!(land()||innerWidth<700)||(typeof _pickerCtx!=='undefined'&&_pickerCtx!=='main'))return r;
+   if((typeof _pickerCtx!=='undefined'&&_pickerCtx!=='main'))return r;
    var body=g('pickerBody'),items=document.querySelectorAll('#transdrop .td-item');
    if(!body||!items.length)return r;
    var row=document.createElement('div');row.className='tchip-row';
@@ -23602,7 +23602,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261215zzzt{abcn';
+var BUILD='20261215zzzt{abcp';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
