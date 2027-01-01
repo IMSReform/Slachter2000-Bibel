@@ -1641,6 +1641,7 @@ function _bootSplashDone(){var w=Math.max(0,1100-(Date.now()-window._bootT0));se
  <svg class="ni" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
  <span class="nl" id="nl-cmnt">Commentary</span>
  </button>
+ <button class="nb" id="nb-ssl" onclick="try{openLessons()}catch(e){}"><span class="nbic" style="display:flex;width:22px;height:22px;align-items:center;justify-content:center"></span><span class="nbl nl">SSL</span></button>
  <button class="nb" id="nb-hist" onclick="openSheet('hist')">
  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
  <span id="nl-hist">History</span>
@@ -1654,6 +1655,12 @@ function _bootSplashDone(){var w=Math.max(0,1100-(Date.now()-window._bootT0));se
  <span id="nl-more">More</span>
  </button>
 </nav>
+<style>#nb-ssl .nbl,#nb-egw .nl{white-space:nowrap}nav.nav .nb{min-width:0}</style>
+<script>/*NAVSSLEGW*/(function(){
+function fill(){try{var it=typeof lsMenuItem==='function'?lsMenuItem():null,b=document.getElementById('nb-ssl');if(b&&it){b.querySelector('.nbic').innerHTML=it.icon;b.querySelector('.nbl').textContent=it.label}}catch(e){}}
+window._navFill=fill;fill();setTimeout(fill,600);
+var _sl=window.setLang;if(typeof _sl==='function'&&!_sl._nv){var g=function(){var r=_sl.apply(this,arguments);try{fill()}catch(e){}return r};g._nv=1;window.setLang=g;try{(0,eval)('setLang=window.setLang')}catch(e){}}
+})();</script>
 
 <!-- SHEETS -->
 <!-- History -->
@@ -13194,6 +13201,7 @@ function renderMore(){
  {id:'study',icon:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="13" y="4" width="8" height="16" rx="1.5"/><line x1="15.5" y1="8" x2="18.5" y2="8"/><line x1="15.5" y1="11.5" x2="18.5" y2="11.5"/><line x1="15.5" y1="15" x2="17.5" y2="15"/></svg>',label:{en:'Study Mode',de:'Studienmodus',es:'Modo de estudio'}[LANG]||'Study Mode',sub:{en:'Best for iPad and/or computer — read on one side, write notes on the other',de:'Am besten für iPad und/oder Computer — auf der einen Seite lesen, auf der anderen Notizen schreiben',es:'Ideal para iPad y/o computadora — lee de un lado, escribe notas del otro'}}
  ];
  items.forEach(function(item){
+ if(item.id==='lessons')return;
  var row=mk('div','');
  row.style.cssText='display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid var(--paper2);cursor:pointer;transition:background .12s;position:relative;padding-right:28px';
  var icon=mk('div','');icon.style.cssText='width:40px;height:40px;border-radius:10px;background:var(--paper2);display:flex;align-items:center;justify-content:center;color:var(--teal);flex-shrink:0';
@@ -23638,7 +23646,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261215zzzt{abcpS';
+var BUILD='20261215zzzt{abcpT';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
