@@ -1655,7 +1655,7 @@ function _bootSplashDone(){var w=Math.max(0,1100-(Date.now()-window._bootT0));se
  <span id="nl-more">More</span>
  </button>
 </nav>
-<style>#nb-ssl .nbl,#nb-egw .nl{white-space:nowrap}#nb-hist{display:none!important}nav.nav .nb{min-width:0}</style>
+<style>#nb-ssl .nbl,#nb-egw .nl{white-space:nowrap}body.phn #nb-hist{display:none!important}body:not(.phn) #nb-ssl,body:not(.phn) #nb-egw{display:none!important}nav.nav .nb{min-width:0}</style>
 <style id="tbicss">
 body.phn #tbar{transition:width .5s cubic-bezier(.22,1,.36,1),transform .4s cubic-bezier(.22,.8,.24,1),opacity .3s ease!important;margin-left:auto!important;margin-right:auto!important;overflow:hidden;align-self:center;width:calc(100% - 20px);box-sizing:border-box}
 body.phn #tbar.tbi-c #prevBtn,body.phn #tbar.tbi-c #nextBtn,body.phn #tbar.tbi-c #tbarScroll>*:not(#chapRef){display:none!important}
@@ -1689,6 +1689,23 @@ addEventListener('resize',function(){if(ph()){if(col)tb.style.width=cw()+'px'}el
 setTimeout(function(){if(ph())collapse()},2000);
 })();</script>
 
+<style id="pfcss">@media(max-width:699px){html.lsfull #lessonMode{bottom:0!important;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))!important;box-sizing:border-box}html.lsfull body{transform:none!important}html.lsfull body.st2{height:var(--vph,100dvh)!important;max-height:var(--vph,100dvh)!important}html.lsfull .nav{z-index:2147483200!important}html.lsfull .sheet,html.lsfull #ovr{z-index:2147483250!important}html.lsfull .sheet.open{z-index:2147483260!important}#lsFull{display:inline-flex!important}body.egmain .nav{z-index:2147483646!important}body.egmain #egPn,body.egmain #egBody0{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important;box-sizing:border-box}}#lsFull{display:none;align-items:center;justify-content:center}</style>
+<script>/*PFULL*/(function(){var H=document.documentElement;
+function ph(){return innerWidth<700&&innerHeight>innerWidth}
+function pref(){try{return localStorage.getItem('pf_split')==='1'}catch(e){return false}}
+function setPref(v){try{localStorage.setItem('pf_split',v?'1':'0')}catch(e){}}
+function full(){H.classList.add('lsfull');H.style.setProperty('--st2h','50dvh');try{window.dispatchEvent(new Event('resize'))}catch(e){}ic()}
+function split(keep){H.classList.remove('lsfull');H.style.setProperty('--st2h','50dvh');try{localStorage.setItem('lsH','50')}catch(e){}try{window.dispatchEvent(new Event('resize'))}catch(e){}ic()}
+window._pfSplitPref=pref;window._pfSplit=function(){if(H.classList.contains('lsfull'))split()};
+window._pfEgwOpen=function(){return document.body.classList.contains('egopen')&&document.body.classList.contains('egmain')};
+function ic(){var b=document.getElementById('lsFull');if(!b)return;var f=H.classList.contains('lsfull');b.title=f?'Split':'Full';b.innerHTML=f?'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="4" y1="11" x2="20" y2="11"/></svg>':'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/></svg>'}
+var t=setInterval(function(){if(typeof window.openLessons!=='function'||typeof window.closeLessons!=='function')return;clearInterval(t);
+function mkb(){if(document.getElementById('lsFull'))return;var c=document.getElementById('lsClose');if(!c)return;var b=document.createElement('button');b.id='lsFull';b.type='button';c.parentNode.insertBefore(b,c);b.onclick=function(){if(H.classList.contains('lsfull')){setPref(1);split()}else{setPref(0);full()}}}
+var o=window.openLessons;window.openLessons=function(){try{if(ph()&&window._pfEgwOpen()&&window.egwClose)window.egwClose()}catch(e){}var r=o.apply(this,arguments);try{mkb()}catch(e){}try{if(ph()&&!pref()&&!document.body.classList.contains('egsplit'))full();else ic()}catch(e){}try{if(ph()&&typeof setNB==='function')setNB('ssl')}catch(e){}return r};try{(0,eval)('openLessons=window.openLessons')}catch(e){}
+var sr=window.showRead;if(typeof sr==='function'){window.showRead=function(){try{if(ph()){if(H.classList.contains('lsm'))window.closeLessons();if(window._pfEgwOpen()&&window.egwClose)window.egwClose()}}catch(e){}return sr.apply(this,arguments)};try{(0,eval)('showRead=window.showRead')}catch(e){}}
+},300);setTimeout(function(){clearInterval(t)},90000);
+try{new MutationObserver(function(){if(H.classList.contains('lsfull')&&!H.classList.contains('lsm'))H.classList.remove('lsfull')}).observe(H,{attributes:true,attributeFilter:['class']})}catch(e){}
+})();</script>
 <script>/*NAVSSLEGW*/(function(){
 function fill(){try{var it=typeof lsMenuItem==='function'?lsMenuItem():null,b=document.getElementById('nb-ssl');if(b&&it){b.querySelector('.nbic').innerHTML=it.icon;b.querySelector('.nbl').textContent=it.label}}catch(e){}}
 window._navFill=fill;fill();setTimeout(fill,600);
@@ -13235,7 +13252,7 @@ function renderMore(){
  {id:'study',icon:'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="4" width="8" height="16" rx="1.5"/><rect x="13" y="4" width="8" height="16" rx="1.5"/><line x1="15.5" y1="8" x2="18.5" y2="8"/><line x1="15.5" y1="11.5" x2="18.5" y2="11.5"/><line x1="15.5" y1="15" x2="17.5" y2="15"/></svg>',label:{en:'Study Mode',de:'Studienmodus',es:'Modo de estudio'}[LANG]||'Study Mode',sub:{en:'Best for iPad and/or computer — read on one side, write notes on the other',de:'Am besten für iPad und/oder Computer — auf der einen Seite lesen, auf der anderen Notizen schreiben',es:'Ideal para iPad y/o computadora — lee de un lado, escribe notas del otro'}}
  ];
  items.forEach(function(item){
- if(item.id==='lessons')return;
+ if(item.id==='lessons'&&document.body.classList.contains('phn'))return;if(item.id==='hist'&&!document.body.classList.contains('phn'))return;
  var row=mk('div','');
  row.style.cssText='display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:1px solid var(--paper2);cursor:pointer;transition:background .12s;position:relative;padding-right:28px';
  var icon=mk('div','');icon.style.cssText='width:40px;height:40px;border-radius:10px;background:var(--paper2);display:flex;align-items:center;justify-content:center;color:var(--teal);flex-shrink:0';
@@ -23680,7 +23697,7 @@ window.closeWcsPresenter=closePres;
 <script src="data/egw_gospels2.js" defer></script><script src="data/egw_pp_en.js" defer></script><script src="data/egw_pk_en.js" defer></script><script src="data/egw_aa_en.js" defer></script><script src="data/egw_gc_en.js" defer></script>
 <script>/*UPDBANNER*/
 (function(){
-var BUILD='20261215zzzt{abcpV';
+var BUILD='20261215zzzt{abcpX';
 window.__BUILD=BUILD;
 var TX={
  t:{en:'New version available',nl:'Nieuwe versie beschikbaar',es:'Nueva versión disponible',de:'Neue Version verfügbar'},
